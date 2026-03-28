@@ -1,0 +1,52 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg width="600" height="400" xmlns="http://www.w3.org/2000/svg">
+  <!-- Background -->
+  <rect width="600" height="400" fill="#f5f5f5"/>
+  
+  <!-- Title -->
+  <text x="300" y="30" text-anchor="middle" font-size="18" font-weight="bold" fill="#333">Tire Building: Bubbles/Voids</text>
+  
+  <!-- Tire Cross Section -->
+  <path d="M 100 100 
+           Q 100 50 300 50 
+           Q 500 50 500 100
+           L 500 250
+           Q 500 300 300 300
+           Q 100 300 100 250
+           Z" 
+        fill="#2c2c2c" stroke="#000" stroke-width="2"/>
+  
+  <!-- Tire Layers -->
+  <path d="M 120 120 Q 300 80 480 120" fill="none" stroke="#444" stroke-width="1"/>
+  <path d="M 120 160 Q 300 120 480 160" fill="none" stroke="#444" stroke-width="1"/>
+  <path d="M 120 200 Q 300 160 480 200" fill="none" stroke="#444" stroke-width="1"/>
+  
+  <!-- Bubbles/Voids (red circles) -->
+  <circle cx="200" cy="140" r="15" fill="#ff6b6b" opacity="0.8"/>
+  <circle cx="350" cy="180" r="20" fill="#ff6b6b" opacity="0.8"/>
+  <circle cx="280" cy="220" r="12" fill="#ff6b6b" opacity="0.8"/>
+  <circle cx="420" cy="160" r="10" fill="#ff6b6b" opacity="0.8"/>
+  
+  <!-- Bubble labels -->
+  <line x1="200" y1="140" x2="200" y2="340" stroke="#ff0000" stroke-width="1"/>
+  <text x="200" y="355" text-anchor="middle" font-size="11" fill="#ff0000">Air Bubble</text>
+  
+  <line x1="350" y1="180" x2="350" y2="340" stroke="#ff0000" stroke-width="1"/>
+  <text x="350" y="355" text-anchor="middle" font-size="11" fill="#ff0000">Large Void</text>
+  
+  <!-- Detail inset showing void cross-section -->
+  <rect x="380" y="320" width="200" height="70" fill="white" stroke="#333" rx="5"/>
+  <text x="480" y="340" text-anchor="middle" font-size="12" font-weight="bold" fill="#333">Void Detail</text>
+  
+  <rect x="400" y="350" width="60" height="30" fill="#2c2c2c"/>
+  <circle cx="430" cy="365" r="10" fill="#ff6b6b"/>
+  <text x="470" y="370" font-size="10" fill="#333">Air entrapment</text>
+  
+  <!-- Legend -->
+  <rect x="50" y="320" width="120" height="70" fill="white" stroke="#ccc" rx="5"/>
+  <text x="110" y="340" text-anchor="middle" font-size="12" font-weight="bold" fill="#333">Legend</text>
+  <rect x="60" y="350" width="20" height="10" fill="#2c2c2c"/>
+  <text x="85" y="358" font-size="10" fill="#333">Rubber</text>
+  <circle cx="70" cy="375" r="6" fill="#ff6b6b"/>
+  <text x="85" y="378" font-size="10" fill="#333">Void</text>
+</svg>

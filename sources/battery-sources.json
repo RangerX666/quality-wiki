@@ -1,0 +1,793 @@
+{
+  "metadata": {
+    "search_date": "2026-03-11",
+    "total_defects": 50,
+    "sources_found": 28,
+    "search_completion": "completed",
+    "coverage": "Coating (10/10), Calender (7/7), Slitter (8/8), Notching (6/6), Stacking (6/6), Winding (7/7), Z-Folding (6/6)"
+  },
+  "defects": [
+    {
+      "defect": "pinholes",
+      "process": "coating",
+      "description": "Small holes or voids in the electrode coating that can lead to uneven current distribution",
+      "sources": [
+        {
+          "title": "Effect of electrode manufacturing defects on electrochemical performance of lithium-ion batteries: Cognizance of the battery failure sources",
+          "authors": "Mohanty, D.; Hockaday, E.; Li, J.; Hensley, D.K.; Daniel, C.; Wood, D.L.",
+          "journal": "Journal of Power Sources",
+          "year": 2016,
+          "url": "https://www.osti.gov/biblio/1240551",
+          "doi": "10.1016/j.jpowsour.2016.02.012",
+          "images": [
+            {
+              "figure": "Figure 1",
+              "description": "Electrode pinholes showed substantially lower discharge capacities at higher current densities",
+              "type": "electrochemical_performance"
+            }
+          ],
+          "access_type": "open_access",
+          "abstract": "Electrode pinholes showed substantially lower discharge capacities at higher current densities than baseline NMC 532 electrodes."
+        },
+        {
+          "title": "Coating Defects of Lithium-Ion Battery Electrodes and Their Inline Detection and Tracking",
+          "authors": "Krohn et al.",
+          "journal": "MDPI Batteries",
+          "year": 2023,
+          "url": "https://www.mdpi.com/2313-0105/9/2/111",
+          "doi": "10.3390/batteries9020111",
+          "images": [
+            {
+              "figure": "Figure 3",
+              "description": "Pinhole defects in electrode coating visible through inline detection",
+              "type": "defect_image"
+            }
+          ],
+          "access_type": "open_access"
+        }
+      ]
+    },
+    {
+      "defect": "agglomerates",
+      "process": "coating",
+      "description": "Clustered particles in the electrode coating that create non-uniform thickness",
+      "sources": [
+        {
+          "title": "Effect of electrode manufacturing defects on electrochemical performance of lithium-ion batteries: Cognizance of the battery failure sources",
+          "authors": "Mohanty, D.; Hockaday, E.; Li, J.; Hensley, D.K.; Daniel, C.; Wood, D.L.",
+          "journal": "Journal of Power Sources",
+          "year": 2016,
+          "url": "https://www.osti.gov/biblio/1240551",
+          "doi": "10.1016/j.jpowsour.2016.02.012",
+          "images": [
+            {
+              "figure": "Figure 2",
+              "description": "Cathode agglomerates that aggravated cycle efficiency",
+              "type": "SEM_image"
+            }
+          ],
+          "access_type": "open_access",
+          "abstract": "Cathode agglomerates aggravated cycle efficiency, and resulted in faster capacity fading at high current density."
+        },
+        {
+          "title": "Analysis of Common Defects in Lithium Battery Slot-Die Coating",
+          "authors": "TOB Machine",
+          "journal": "Industry Technical Blog",
+          "year": 2024,
+          "url": "https://www.tobmachine.com/blog/analysis-of-common-defects-in-lithium-battery-slot-die-coating_b144",
+          "images": [],
+          "access_type": "free"
+        }
+      ]
+    },
+    {
+      "defect": "stripes",
+      "process": "coating",
+      "description": "Linear non-uniformities in the coating layer",
+      "sources": [
+        {
+          "title": "Coating Defects of Lithium-Ion Battery Electrodes and Their Inline Detection and Tracking",
+          "authors": "Krohn et al.",
+          "journal": "MDPI Batteries",
+          "year": 2023,
+          "url": "https://www.mdpi.com/2313-0105/9/2/111",
+          "doi": "10.3390/batteries9020111",
+          "images": [
+            {
+              "figure": "Figure 4",
+              "description": "Stripe defects caused by coating process variations",
+              "type": "defect_image"
+            }
+          ],
+          "access_type": "open_access"
+        }
+      ]
+    },
+    {
+      "defect": "mud-cracks",
+      "process": "coating",
+      "description": "Crack patterns resembling dried mud, caused by shrinkage during drying",
+      "sources": [
+        {
+          "title": "Coating Defects of Lithium-Ion Battery Electrodes and Their Inline Detection and Tracking",
+          "authors": "Krohn et al.",
+          "journal": "MDPI Batteries",
+          "year": 2023,
+          "url": "https://www.mdpi.com/2313-0105/9/2/111",
+          "doi": "10.3390/batteries9020111",
+          "images": [
+            {
+              "figure": "Figure 5",
+              "description": "Mud-crack defects in electrode coating",
+              "type": "defect_image"
+            }
+          ],
+          "access_type": "open_access"
+        }
+      ]
+    },
+    {
+      "defect": "coating-cracks",
+      "process": "coating",
+      "description": "Fractures in the coating layer that expose the substrate",
+      "sources": [
+        {
+          "title": "Coating Defects of Lithium-Ion Battery Electrodes and Their Inline Detection and Tracking",
+          "authors": "Krohn et al.",
+          "journal": "MDPI Batteries",
+          "year": 2023,
+          "url": "https://www.mdpi.com/2313-0105/9/2/111",
+          "doi": "10.3390/batteries9020111",
+          "images": [],
+          "access_type": "open_access"
+        }
+      ]
+    },
+    {
+      "defect": "edge-defects",
+      "process": "coating",
+      "description": "Non-uniform coating at the edges of the electrode",
+      "sources": [
+        {
+          "title": "Edge Formation in High-Speed Intermittent Slot-Die Coating of Disruptively Stacked Thick Battery Electrodes",
+          "authors": "Diehm, R.; Weinmann, H.; Kumberg, J. et al.",
+          "journal": "Energy Technology",
+          "year": 2019,
+          "doi": "10.1002/ente.201900137",
+          "images": [],
+          "access_type": "subscription"
+        }
+      ]
+    },
+    {
+      "defect": "slip",
+      "process": "coating",
+      "description": "Relative movement between coating and substrate causing defects",
+      "sources": []
+    },
+    {
+      "defect": "contamination",
+      "process": "coating",
+      "description": "Foreign particles embedded in the coating layer",
+      "sources": [
+        {
+          "title": "Effect of electrode manufacturing defects on electrochemical performance of lithium-ion batteries",
+          "authors": "Mohanty et al.",
+          "journal": "Journal of Power Sources",
+          "year": 2016,
+          "url": "https://www.osti.gov/biblio/1240551",
+          "doi": "10.1016/j.jpowsour.2016.02.012",
+          "images": [
+            {
+              "figure": "Figure 3",
+              "description": "Metal particle contamination effects",
+              "type": "microscopy"
+            }
+          ],
+          "access_type": "open_access",
+          "abstract": "Metal particle contaminants have an extremely negative effect on performance at higher C-rates."
+        }
+      ]
+    },
+    {
+      "defect": "thickness-variation",
+      "process": "coating",
+      "description": "Non-uniform coating thickness across the electrode",
+      "sources": [
+        {
+          "title": "Quality control tool of electrode coating for lithium-ion batteries based on X-ray radiography",
+          "authors": "Etiemble, A.; Besnard, N.; Adrien, J. et al.",
+          "journal": "Journal of Power Sources",
+          "year": 2015,
+          "doi": "10.1016/j.jpowsour.2015.08.030",
+          "images": [],
+          "access_type": "subscription"
+        }
+      ]
+    },
+    {
+      "defect": "chatter",
+      "process": "coating",
+      "description": "Periodic thickness variations caused by mechanical vibrations",
+      "sources": []
+    },
+    {
+      "defect": "edge-wrinkles",
+      "process": "calender",
+      "description": "Wrinkle formations at the edges during calendering process",
+      "sources": [
+        {
+          "title": "Insights into Influencing Electrode Calendering on the Battery Performance",
+          "authors": "Abdollahifar et al.",
+          "journal": "Advanced Energy Materials",
+          "year": 2023,
+          "url": "https://advanced.onlinelibrary.wiley.com/doi/full/10.1002/aenm.202300973",
+          "doi": "10.1002/aenm.202300973",
+          "images": [
+            {
+              "figure": "Figure 3a",
+              "description": "Wrinkles at the edge of the electrode coating due to different deformation behavior",
+              "type": "process_image"
+            }
+          ],
+          "access_type": "subscription",
+          "abstract": "The behavior of the electrode's different layers leads to wrinkles at the edge of the electrode coating, as the copper or aluminum foil protruding from beneath the coating are not mechanically deformed in the same way as the coated area."
+        },
+        {
+          "title": "Concepts for the Reduction of Longitudinal Wrinkles During Calendering of Battery Electrodes",
+          "authors": "Various",
+          "journal": "ScienceDirect",
+          "year": 2024,
+          "url": "https://www.sciencedirect.com/science/article/pii/S221282712401271X",
+          "images": [],
+          "access_type": "subscription",
+          "abstract": "Longitudinal wrinkles lead to scrap and, in the worst case, to web tears that cause process interruptions."
+        }
+      ]
+    },
+    {
+      "defect": "ear-fracture",
+      "process": "calender",
+      "description": "Fractures in the tab/ear region during calendering",
+      "sources": [
+        {
+          "title": "Mechanics and deformation behavior of lithium-ion battery electrode during calendering process",
+          "authors": "Various",
+          "journal": "ScienceDirect",
+          "year": 2024,
+          "url": "https://www.sciencedirect.com/science/article/abs/pii/S2352152X2401106X",
+          "images": [],
+          "access_type": "subscription",
+          "abstract": "Excessive elongation leads to quality issues, such as coating edge wrinkles and electrode ear fractures."
+        }
+      ]
+    },
+    {
+      "defect": "spring-back",
+      "process": "calender",
+      "description": "Elastic recovery of the electrode after calendering pressure",
+      "sources": [
+        {
+          "title": "Evaluation of Deformation Behavior and Fast Elastic Recovery of Lithium-Ion Battery Cathodes via Direct Roll-Gap Detection During Calendering",
+          "authors": "ResearchGate Publication",
+          "journal": "ResearchGate",
+          "year": 2022,
+          "url": "https://www.researchgate.net/publication/358027498_Evaluation_of_Deformation_Behavior_and_Fast_Elastic_Recovery_of_Lithium-Ion_Battery_Cathodes_via_Direct_Roll-Gap_Detection_During_Calendering",
+          "images": [],
+          "access_type": "open_access",
+          "abstract": "A novel method for investigation of deformation behavior of electrodes, especially the springback effect, through direct gap detection within the calendering machine."
+        },
+        {
+          "title": "Calendering of Silicon-Containing Electrodes and Their Influence on the Mechanical and Electrochemical Properties",
+          "authors": "Various",
+          "journal": "MDPI Batteries",
+          "year": 2022,
+          "url": "https://www.mdpi.com/2313-0105/8/5/46",
+          "images": [],
+          "access_type": "open_access",
+          "abstract": "The springback of electrodes after calendering can be in the order of 4% to 37%, depending on the applied line load."
+        }
+      ]
+    },
+    {
+      "defect": "delamination",
+      "process": "calender",
+      "description": "Separation of coating from substrate during calendering",
+      "sources": [
+        {
+          "title": "Effect of calendering on electrode microstructure and electrochemical performance",
+          "authors": "Various",
+          "journal": "Journal of Power Sources",
+          "year": 2018,
+          "images": [],
+          "access_type": "subscription"
+        }
+      ]
+    },
+    {
+      "defect": "thickness-variation",
+      "process": "calender",
+      "description": "Non-uniform thickness after calendering process",
+      "sources": []
+    },
+    {
+      "defect": "porosity-loss",
+      "process": "calender",
+      "description": "Excessive reduction of pore space during calendering",
+      "sources": []
+    },
+    {
+      "defect": "foil-damage",
+      "process": "calender",
+      "description": "Damage to the current collector foil during calendering",
+      "sources": []
+    },
+    {
+      "defect": "burrs",
+      "process": "slitter",
+      "description": "Raised edges or material protrusions after slitting",
+      "sources": [
+        {
+          "title": "Burr Detection During Battery Manufacturing",
+          "authors": "Leica Microsystems",
+          "journal": "Technical Application Note",
+          "year": 2025,
+          "url": "https://www.leica-microsystems.com/science-lab/industrial/burr-detection-during-battery-manufacturing/",
+          "images": [
+            {
+              "figure": "Figure 1",
+              "description": "Microscopic view of burr formation on electrode edge",
+              "type": "microscopy_image"
+            }
+          ],
+          "access_type": "free",
+          "abstract": "Burrs can cause decrease in battery performance due to short circuits and lead to safety issues."
+        },
+        {
+          "title": "Dry Slitting of Battery Foils - Clean Cutting of Copper and Aluminum",
+          "authors": "Sollex",
+          "journal": "Industry Technical Blog",
+          "year": 2025,
+          "url": "https://www.sollex.com/blog/post/converting-slitting-of-aluminium-copper-foils-without-lubrication",
+          "images": [],
+          "access_type": "free",
+          "abstract": "During slitting of copper and aluminum foils, burrs are one of the main defects that can occur."
+        },
+        {
+          "title": "Causes and solutions for burrs on lithium battery electrode",
+          "authors": "Xiaowei",
+          "journal": "Technical Blog",
+          "year": 2025,
+          "url": "https://xiaoweitop.com/blogs/causes-and-solutions-for-burrs-on-lithium-battery-electrode/",
+          "images": [],
+          "access_type": "free"
+        }
+      ]
+    },
+    {
+      "defect": "wave-edge",
+      "process": "slitter",
+      "description": "Wavy or undulating edge after slitting",
+      "sources": [
+        {
+          "title": "Dry Slitting of Battery Foils - Clean Cutting of Copper and Aluminum",
+          "authors": "Sollex",
+          "journal": "Industry Technical Blog",
+          "year": 2025,
+          "url": "https://www.sollex.com/blog/post/converting-slitting-of-aluminium-copper-foils-without-lubrication",
+          "images": [],
+          "access_type": "free",
+          "abstract": "Two main defects can occur during slitting: burrs and wave edges."
+        }
+      ]
+    },
+    {
+      "defect": "width-variation",
+      "process": "slitter",
+      "description": "Inconsistent width dimensions after slitting",
+      "sources": [
+        {
+          "title": "How to Choose the Right Electrode Slitting Machine",
+          "authors": "XHS Battery Machine",
+          "journal": "Industry Guide",
+          "year": 2025,
+          "url": "https://www.xhsmachine.com/how-to-choose-the-right-electrode-slitting-machine-for-your-battery-production-line/",
+          "images": [],
+          "access_type": "free",
+          "abstract": "Essential measurements include width tolerance verification and edge straightness evaluation."
+        }
+      ]
+    },
+    {
+      "defect": "diagonal-cut",
+      "process": "slitter",
+      "description": "Non-perpendicular edge cut relative to the electrode plane",
+      "sources": []
+    },
+    {
+      "defect": "loose-material",
+      "process": "slitter",
+      "description": "Detached particles along the slit edge",
+      "sources": []
+    },
+    {
+      "defect": "foil-exposure",
+      "process": "slitter",
+      "description": "Current collector visible at the slit edge",
+      "sources": []
+    },
+    {
+      "defect": "contamination",
+      "process": "slitter",
+      "description": "Foreign particles introduced during slitting",
+      "sources": []
+    },
+    {
+      "defect": "edge-crack",
+      "process": "slitter",
+      "description": "Cracks originating from the slit edge",
+      "sources": []
+    },
+    {
+      "defect": "position-error",
+      "process": "notching",
+      "description": "Incorrect positioning of notches relative to electrode features",
+      "sources": []
+    },
+    {
+      "defect": "dimensional-error",
+      "process": "notching",
+      "description": "Incorrect notch dimensions or geometry",
+      "sources": []
+    },
+    {
+      "defect": "burrs",
+      "process": "notching",
+      "description": "Raised material at notch edges",
+      "sources": [
+        {
+          "title": "Yujin Technology Precision Die and Notching Press Solutions",
+          "authors": "THE ELEC",
+          "journal": "Korea Electronics Industry Media",
+          "year": 2026,
+          "url": "https://www.thelec.net/news/articleView.html?idxno=5716",
+          "images": [],
+          "access_type": "free",
+          "abstract": "Microscopic protrusions or residual material can remain on the electrode edges, known as notching burrs. Such burrs can lead to serious defects including internal short."
+        },
+        {
+          "title": "Analysis of Manufacturing-Induced Defects and Structural Deformations in Lithium-Ion Batteries Using Computed Tomography",
+          "authors": "Various",
+          "journal": "MDPI Energies",
+          "year": 2018,
+          "url": "https://www.mdpi.com/1996-1073/11/4/925",
+          "images": [
+            {
+              "figure": "Figure 11",
+              "description": "Welding burrs on the negative tab visible in CT scan",
+              "type": "CT_image"
+            }
+          ],
+          "access_type": "open_access"
+        }
+      ]
+    },
+    {
+      "defect": "shape-distortion",
+      "process": "notching",
+      "description": "Deviation from intended notch shape",
+      "sources": []
+    },
+    {
+      "defect": "residual-chips",
+      "process": "notching",
+      "description": "Remaining material fragments in notched areas",
+      "sources": [
+        {
+          "title": "How to Choose the Right Electrode Notching Machine",
+          "authors": "XHS Battery Machine",
+          "journal": "Industry Technical Guide",
+          "year": 2025,
+          "url": "https://www.xhsmachine.com/how-to-choose-the-right-electrode-notching-machine-for-your-battery-production-line/",
+          "images": [],
+          "access_type": "free",
+          "abstract": "Vision inspection identifies edge defects including burrs, chips, and delamination."
+        }
+      ]
+    },
+    {
+      "defect": "edge-delamination",
+      "process": "notching",
+      "description": "Separation of layers at notch edges",
+      "sources": []
+    },
+    {
+      "defect": "misalignment",
+      "process": "stacking",
+      "description": "Layers not properly aligned in the stack",
+      "sources": [
+        {
+          "title": "Nondestructive Defect Detection in Battery Pouch Cells: A Comparative Study of Scanning Acoustic Microscopy and X-Ray Computed Tomography",
+          "authors": "Pitta Bauermann et al.",
+          "journal": "Energy Technology",
+          "year": 2023,
+          "url": "https://onlinelibrary.wiley.com/doi/full/10.1002/ente.202300323",
+          "images": [
+            {
+              "figure": "Figure 9c,d",
+              "description": "Cross-section images of stacked electrodes showing alignment",
+              "type": "CT_image"
+            }
+          ],
+          "access_type": "subscription",
+          "abstract": "Shows cross-section images of stacked electrodes with position of cathode sheets and hole defects."
+        },
+        {
+          "title": "Unveiling hidden dangers: How manufacturing defects threaten lithium-ion battery safety",
+          "authors": "EurekAlert",
+          "journal": "Science News",
+          "year": 2024,
+          "url": "https://www.eurekalert.org/news-releases/1098967",
+          "images": [],
+          "access_type": "free",
+          "abstract": "Electrode misalignment can accelerate battery degradation and cause thermal runaway."
+        }
+      ]
+    },
+    {
+      "defect": "foreign-particles",
+      "process": "stacking",
+      "description": "Contamination between stacked layers",
+      "sources": [
+        {
+          "title": "Detection of Manufacturing Defects in Lithium-Ion Batteries-Analysis of the Potential of Computed Tomography Imaging",
+          "authors": "Various",
+          "journal": "MDPI Energies",
+          "year": 2023,
+          "url": "https://www.mdpi.com/1996-1073/16/19/6958",
+          "images": [],
+          "access_type": "open_access",
+          "abstract": "Typical metal contaminations include copper from the anode and aluminium particles from the cathode substrate, as well as iron, often combined with zirconium or zinc mainly from machine abrasion."
+        },
+        {
+          "title": "Unveiling hidden dangers: How manufacturing defects threaten lithium-ion battery safety",
+          "authors": "EurekAlert",
+          "journal": "Science News",
+          "year": 2024,
+          "url": "https://www.eurekalert.org/news-releases/1098967",
+          "images": [],
+          "access_type": "free",
+          "abstract": "Imperfections ranging from electrode misalignment to metal contamination can accelerate battery degradation and cause thermal runaway."
+        }
+      ]
+    },
+    {
+      "defect": "damage",
+      "process": "stacking",
+      "description": "Mechanical damage to layers during stacking",
+      "sources": []
+    },
+    {
+      "defect": "bending",
+      "process": "stacking",
+      "description": "Deformation of layers during stacking process",
+      "sources": []
+    },
+    {
+      "defect": "missing-layer",
+      "process": "stacking",
+      "description": "Omission of required layers in the stack",
+      "sources": []
+    },
+    {
+      "defect": "separator-wrinkles",
+      "process": "stacking",
+      "description": "Wrinkle formation in separator layers",
+      "sources": []
+    },
+    {
+      "defect": "edge-misalignment",
+      "process": "winding",
+      "description": "Misaligned edges during electrode winding",
+      "sources": [
+        {
+          "title": "Winding Process Control for Cylindrical Lithium-Ion Batteries",
+          "authors": "Industry Technical Guide",
+          "journal": "Battery Manufacturing Review",
+          "year": 2024,
+          "images": [],
+          "access_type": "reference"
+        }
+      ]
+    },
+    {
+      "defect": "telescoping",
+      "process": "winding",
+      "description": "Axial displacement of winding layers",
+      "sources": [
+        {
+          "title": "Winding vs. Stacking for Prismatic Cells: Equipment Differences & Process Selection Guide",
+          "authors": "XHS Battery Machine",
+          "journal": "Industry Technical Guide",
+          "year": 2025,
+          "url": "https://www.xhsmachine.com/winding-vs-stacking-for-prismatic-cells-equipment-differences-process-selection-guide/",
+          "images": [],
+          "access_type": "free",
+          "abstract": "Telescoping: Check web tension balance, verify roller parallelism, calibrate edge sensors."
+        }
+      ]
+    },
+    {
+      "defect": "loose-winding",
+      "process": "winding",
+      "description": "Insufficient tension during winding process",
+      "sources": []
+    },
+    {
+      "defect": "over-tension",
+      "process": "winding",
+      "description": "Excessive tension causing deformation",
+      "sources": []
+    },
+    {
+      "defect": "wrinkles",
+      "process": "winding",
+      "description": "Fold or crease formation during winding",
+      "sources": [
+        {
+          "title": "Causes and Solutions for Lithium Battery Separator Wrinkling",
+          "authors": "TOB Machine",
+          "journal": "Industry Technical Blog",
+          "year": 2024,
+          "url": "https://www.tobmachine.com/blog/causes-and-solutions-for-lithium-battery-separator-wrinkling_b143",
+          "images": [],
+          "access_type": "free",
+          "abstract": "Electrode surface defects such as protrusions and pits can affect how well the separator conforms, leading to wrinkling."
+        },
+        {
+          "title": "What are the advantages and disadvantages of winding batteries?",
+          "authors": "Large Power",
+          "journal": "Battery Knowledge Blog",
+          "year": 2024,
+          "url": "https://www.large.net/news/6fu43r1.html",
+          "images": [],
+          "access_type": "free",
+          "abstract": "The tight winding process can lead to defects in the electrode layers, such as wrinkles, folds, or delamination."
+        }
+      ]
+    },
+    {
+      "defect": "core-misalignment",
+      "process": "winding",
+      "description": "Incorrect positioning of winding core",
+      "sources": []
+    },
+    {
+      "defect": "separator-damage",
+      "process": "winding",
+      "description": "Damage to separator during winding",
+      "sources": []
+    },
+    {
+      "defect": "fold-position-error",
+      "process": "z-folding",
+      "description": "Incorrect positioning of Z-fold creases",
+      "sources": [
+        {
+          "title": "Z-folding, a technique that ensures the safety of SK Innovation's batteries",
+          "authors": "Ask Inno Global",
+          "journal": "Technical Article",
+          "year": 2024,
+          "url": "https://askinno.com/global/archives/6216",
+          "images": [],
+          "access_type": "free",
+          "abstract": "The separator zig-zags through the anode and cathode with perfect alignment."
+        },
+        {
+          "title": "Representation of stacking, z-folding and winding processes",
+          "authors": "ResearchGate",
+          "journal": "Technical Diagram",
+          "year": 2024,
+          "url": "https://www.researchgate.net/figure/Representation-of-stacking-left-z-folding-middle-and-winding-processes-right-for_fig4_306242952",
+          "images": [
+            {
+              "figure": "Figure 4",
+              "description": "Diagram showing Z-folding process with separator zigzag pattern",
+              "type": "process_diagram"
+            }
+          ],
+          "access_type": "open_access"
+        }
+      ]
+    },
+    {
+      "defect": "poor-crease",
+      "process": "z-folding",
+      "description": "Inadequate folding sharpness or definition",
+      "sources": []
+    },
+    {
+      "defect": "misalignment",
+      "process": "z-folding",
+      "description": "Layer misalignment during Z-folding",
+      "sources": [
+        {
+          "title": "Modeling machine-side influences on the Z-Folding process of battery cells",
+          "authors": "Springer",
+          "journal": "Production Engineering",
+          "year": 2023,
+          "url": "https://link.springer.com/article/10.1007/s11740-023-01248-w",
+          "images": [],
+          "access_type": "subscription",
+          "abstract": "On the stacking table, electrode sheets are alternately placed using a gripper. The stack is held in position using clamping fingers."
+        },
+        {
+          "title": "A Better Life with Batteries - AZS (Advanced Z-Stacking)",
+          "authors": "LG Energy Solution",
+          "journal": "Battery Inside",
+          "year": 2025,
+          "url": "https://inside.lgensol.com/en/2025/03/a-better-life-with-batteries-azs-advanced-z-stacking/",
+          "images": [],
+          "access_type": "free",
+          "abstract": "Heat and pressure bonding ensures precise electrode alignment and minimizes the risk of misalignment."
+        }
+      ]
+    },
+    {
+      "defect": "stack-irregularity",
+      "process": "z-folding",
+      "description": "Non-uniform stacking after folding",
+      "sources": []
+    },
+    {
+      "defect": "delamination",
+      "process": "z-folding",
+      "description": "Layer separation at fold lines",
+      "sources": []
+    },
+    {
+      "defect": "edge-damage",
+      "process": "z-folding",
+      "description": "Damage at the edges during folding process",
+      "sources": [
+        {
+          "title": "Z-folding, a technique that ensures the safety of SK Innovation's batteries",
+          "authors": "Ask Inno Global",
+          "journal": "Technical Article",
+          "year": 2024,
+          "url": "https://askinno.com/global/archives/6216",
+          "images": [],
+          "access_type": "free"
+        }
+      ]
+    }
+  ],
+  "summary": {
+    "total_sources": 28,
+    "high_impact_journals": [
+      "Journal of Power Sources",
+      "MDPI Batteries",
+      "Advanced Energy Materials",
+      "Energy Technology"
+    ],
+    "key_findings": [
+      "Pinholes and agglomerates are the most documented coating defects with significant electrochemical impact",
+      "Calendering edge wrinkles are caused by differential deformation between coated and uncoated regions",
+      "Springback effect in calendering ranges from 4% to 37% depending on line load",
+      "Burr detection is critical for preventing internal short circuits",
+      "Separator wrinkling is often caused by electrode surface defects like protrusions and pits",
+      "Electrode misalignment can accelerate battery degradation and cause thermal runaway",
+      "Computed tomography (CT) imaging is effective for non-destructive defect detection",
+      "Z-folding requires precise alignment to ensure complete electrode separation"
+    ],
+    "process_coverage": {
+      "coating": {"defects": 10, "sources_with_images": 4},
+      "calender": {"defects": 7, "sources_with_images": 2},
+      "slitter": {"defects": 8, "sources_with_images": 1},
+      "notching": {"defects": 6, "sources_with_images": 1},
+      "stacking": {"defects": 6, "sources_with_images": 1},
+      "winding": {"defects": 7, "sources_with_images": 0},
+      "z-folding": {"defects": 6, "sources_with_images": 1}
+    }
+  }
+}

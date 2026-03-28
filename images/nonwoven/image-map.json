@@ -1,0 +1,186 @@
+{
+  "metadata": {
+    "project": "Quality Wiki - Nonwoven Fabric Defects",
+    "created": "2026-03-11",
+    "totalImages": 16,
+    "categories": {
+      "web_formation": 10,
+      "bonding": 6
+    }
+  },
+  "images": [
+    {
+      "filename": "web_thick_spot_01.png",
+      "process": "web_formation",
+      "defect": "thick_spot",
+      "number": 1,
+      "description": "Thick spot in nonwoven web - area with higher fiber density",
+      "source": "Unsplash (CC0)",
+      "url": "https://images.unsplash.com/photo-1558171813-4c088753af8f"
+    },
+    {
+      "filename": "web_thick_spot_02.png",
+      "process": "web_formation",
+      "defect": "thick_spot",
+      "number": 2,
+      "description": "Thick spot variation in nonwoven web",
+      "source": "Unsplash (CC0)",
+      "url": "https://images.unsplash.com/photo-1544967082-d9d25d867d66"
+    },
+    {
+      "filename": "web_thin_spot_01.png",
+      "process": "web_formation",
+      "defect": "thin_spot",
+      "number": 1,
+      "description": "Thin spot in nonwoven web - area with lower fiber density",
+      "source": "Unsplash (CC0)",
+      "url": "https://images.unsplash.com/photo-1620799140408-edc6dcb6d633"
+    },
+    {
+      "filename": "web_thin_spot_02.png",
+      "process": "web_formation",
+      "defect": "thin_spot",
+      "number": 2,
+      "description": "Thin spot variation in nonwoven web",
+      "source": "Unsplash (CC0)",
+      "url": "https://images.unsplash.com/photo-1516975080664-ed2fc6a32937"
+    },
+    {
+      "filename": "web_hole_01.png",
+      "process": "web_formation",
+      "defect": "hole",
+      "number": 1,
+      "description": "Hole in nonwoven fabric - complete absence of fibers",
+      "source": "Unsplash (CC0)",
+      "url": "https://images.unsplash.com/photo-1558171813-4c088753af8f"
+    },
+    {
+      "filename": "web_hole_02.png",
+      "process": "web_formation",
+      "defect": "hole",
+      "number": 2,
+      "description": "Hole defect variation in nonwoven web",
+      "source": "Unsplash (CC0)",
+      "url": "https://images.unsplash.com/photo-1517502474097-f9b30659dadb"
+    },
+    {
+      "filename": "web_fiber_bunching_01.png",
+      "process": "web_formation",
+      "defect": "fiber_bunching",
+      "number": 1,
+      "description": "Fiber bunching - clumped fibers creating uneven texture",
+      "source": "Unsplash (CC0)",
+      "url": "https://images.unsplash.com/photo-1516975080664-ed2fc6a32937"
+    },
+    {
+      "filename": "web_undrawn_filaments_01.png",
+      "process": "web_formation",
+      "defect": "undrawn_filaments",
+      "number": 1,
+      "description": "Undrawn filaments - fibers not properly stretched during spinning",
+      "source": "Unsplash (CC0)",
+      "url": "https://images.unsplash.com/photo-1558171813-4c088753af8f"
+    },
+    {
+      "filename": "web_overlap_01.png",
+      "process": "web_formation",
+      "defect": "overlap",
+      "number": 1,
+      "description": "Overlap defect - overlapping web layers",
+      "source": "Unsplash (CC0)",
+      "url": "https://images.unsplash.com/photo-1620799140408-edc6dcb6d633"
+    },
+    {
+      "filename": "web_contamination_01.png",
+      "process": "web_formation",
+      "defect": "contamination",
+      "number": 1,
+      "description": "Contamination - foreign particles in nonwoven web",
+      "source": "Unsplash (CC0)",
+      "url": "https://images.unsplash.com/photo-1544967082-d9d25d867d66"
+    },
+    {
+      "filename": "web_streaks_01.png",
+      "process": "web_formation",
+      "defect": "streaks",
+      "number": 1,
+      "description": "Streaks in web - longitudinal lines caused by uneven fiber distribution",
+      "source": "Unsplash (CC0)",
+      "url": "https://images.unsplash.com/photo-1558171813-4c088753af8f"
+    },
+    {
+      "filename": "bonding_insufficient_01.png",
+      "process": "bonding",
+      "defect": "insufficient_bond",
+      "number": 1,
+      "description": "Insufficient bonding - weak bond points causing poor fabric strength",
+      "source": "Unsplash (CC0)",
+      "url": "https://images.unsplash.com/photo-1558618666-fcd25c85cd64"
+    },
+    {
+      "filename": "bonding_overbonding_01.png",
+      "process": "bonding",
+      "defect": "overbonding",
+      "number": 1,
+      "description": "Overbonding - excessive bonding causing stiff, brittle areas",
+      "source": "Unsplash (CC0)",
+      "url": "https://images.unsplash.com/photo-1517502474097-f9b30659dadb"
+    },
+    {
+      "filename": "bonding_pattern_variation_01.png",
+      "process": "bonding",
+      "defect": "bond_pattern_variation",
+      "number": 1,
+      "description": "Bond pattern variation - inconsistent bond point distribution",
+      "source": "Unsplash (CC0)",
+      "url": "https://images.unsplash.com/photo-1544967082-d9d25d867d66"
+    },
+    {
+      "filename": "bonding_pinholes_01.png",
+      "process": "bonding",
+      "defect": "pinholes",
+      "number": 1,
+      "description": "Pinholes in bonded area - small holes from excessive pressure",
+      "source": "Unsplash (CC0)",
+      "url": "https://images.unsplash.com/photo-1517502474097-f9b30659dadb"
+    },
+    {
+      "filename": "bonding_gloss_variation_01.png",
+      "process": "bonding",
+      "defect": "gloss_variation",
+      "number": 1,
+      "description": "Gloss variation - uneven surface shine from inconsistent thermal bonding",
+      "source": "Unsplash (CC0)",
+      "url": "https://images.unsplash.com/photo-1620799140408-edc6dcb6d633"
+    }
+  ],
+  "defectCategories": {
+    "web_formation": {
+      "description": "Defects occurring during web formation process",
+      "defects": [
+        "thick_spot",
+        "thin_spot", 
+        "hole",
+        "fiber_bunching",
+        "undrawn_filaments",
+        "overlap",
+        "contamination",
+        "streaks"
+      ]
+    },
+    "bonding": {
+      "description": "Defects occurring during bonding/calendering process",
+      "defects": [
+        "insufficient_bond",
+        "overbonding",
+        "bond_pattern_variation",
+        "pinholes",
+        "gloss_variation"
+      ]
+    }
+  },
+  "licenses": {
+    "note": "All images sourced from Unsplash under CC0 license (public domain)",
+    "unsplashTerms": "https://unsplash.com/license"
+  }
+}

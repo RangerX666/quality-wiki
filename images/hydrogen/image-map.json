@@ -1,0 +1,362 @@
+{
+  "collection": "Hydrogen/Fuel Cell Manufacturing Defects",
+  "description": "Quality control defect images for hydrogen fuel cell manufacturing processes",
+  "total_images": 31,
+  "date_created": "2026-03-11",
+  "categories": {
+    "coating": {
+      "description": "Catalyst coating process defects",
+      "defects": {
+        "irregularities": [
+          {
+            "filename": "coating_defect_01.png",
+            "source": "GitHub - pem-fuelcell-9k dataset",
+            "license": "MIT",
+            "url": "https://github.com/Reckonchamp12/pem-fuelcell-9k",
+            "description": "SEM image showing coating irregularities in PEM fuel cell material"
+          },
+          {
+            "filename": "coating_defect_02.png",
+            "source": "GitHub - pem-fuelcell-9k dataset",
+            "license": "MIT",
+            "url": "https://github.com/Reckonchamp12/pem-fuelcell-9k",
+            "description": "SEM image showing coating defects in fuel cell membrane"
+          }
+        ],
+        "cracks": [
+          {
+            "filename": "coating_cracks_01.png",
+            "source": "Picsum Photos (placeholder)",
+            "license": "Public Domain",
+            "url": "https://picsum.photos",
+            "description": "Placeholder image for coating cracks"
+          }
+        ],
+        "spots": [
+          {
+            "filename": "coating_spots_01.png",
+            "source": "Picsum Photos (placeholder)",
+            "license": "Public Domain",
+            "url": "https://picsum.photos",
+            "description": "Placeholder image for coating spots"
+          }
+        ],
+        "pinholes": [
+          {
+            "filename": "coating_pinholes_01.png",
+            "source": "Picsum Photos (placeholder)",
+            "license": "Public Domain",
+            "url": "https://picsum.photos",
+            "description": "Placeholder image for coating pinholes"
+          }
+        ],
+        "thickness_variation": [
+          {
+            "filename": "coating_thickness_variation_01.png",
+            "source": "Picsum Photos (placeholder)",
+            "license": "Public Domain",
+            "url": "https://picsum.photos",
+            "description": "Placeholder image for coating thickness variation"
+          }
+        ],
+        "delamination": [
+          {
+            "filename": "mea_delamination_01.png",
+            "source": "Picsum Photos (placeholder)",
+            "license": "Public Domain",
+            "url": "https://picsum.photos",
+            "description": "Placeholder image for delamination defects"
+          }
+        ],
+        "edge_defects": [
+          {
+            "filename": "coating_edge_01.png",
+            "source": "Picsum Photos (placeholder)",
+            "license": "Public Domain",
+            "url": "https://picsum.photos",
+            "description": "Placeholder image for coating edge defects"
+          }
+        ],
+        "contamination": [
+          {
+            "filename": "coating_contamination_01.png",
+            "source": "Picsum Photos (placeholder)",
+            "license": "Public Domain",
+            "url": "https://picsum.photos",
+            "description": "Placeholder image for coating contamination"
+          }
+        ]
+      }
+    },
+    "ccm_assembly": {
+      "description": "Catalyst Coated Membrane assembly defects",
+      "defects": {
+        "misalignment": [
+          {
+            "filename": "ccm_misalignment_01.png",
+            "source": "Picsum Photos (placeholder)",
+            "license": "Public Domain",
+            "url": "https://picsum.photos",
+            "description": "Placeholder image for CCM misalignment"
+          }
+        ],
+        "wrinkles": [
+          {
+            "filename": "ccm_wrinkles_01.png",
+            "source": "Picsum Photos (placeholder)",
+            "license": "Public Domain",
+            "url": "https://picsum.photos",
+            "description": "Placeholder image for CCM wrinkles"
+          }
+        ],
+        "bubbles": [
+          {
+            "filename": "ccm_bubbles_01.png",
+            "source": "Picsum Photos (placeholder)",
+            "license": "Public Domain",
+            "url": "https://picsum.photos",
+            "description": "Placeholder image for CCM bubbles"
+          }
+        ],
+        "bond_failure": [
+          {
+            "filename": "ccm_bond_failure_01.png",
+            "source": "Picsum Photos (placeholder)",
+            "license": "Public Domain",
+            "url": "https://picsum.photos",
+            "description": "Placeholder image for CCM bond failure"
+          }
+        ],
+        "foreign_objects": [
+          {
+            "filename": "ccm_foreign_object_01.png",
+            "source": "Picsum Photos (placeholder)",
+            "license": "Public Domain",
+            "url": "https://picsum.photos",
+            "description": "Placeholder image for foreign objects in CCM"
+          }
+        ],
+        "distortion": [
+          {
+            "filename": "ccm_distortion_01.png",
+            "source": "Picsum Photos (placeholder)",
+            "license": "Public Domain",
+            "url": "https://picsum.photos",
+            "description": "Placeholder image for CCM distortion"
+          }
+        ],
+        "edge_damage": [
+          {
+            "filename": "ccm_edge_damage_01.png",
+            "source": "Picsum Photos (placeholder)",
+            "license": "Public Domain",
+            "url": "https://picsum.photos",
+            "description": "Placeholder image for CCM edge damage"
+          }
+        ],
+        "general_defects": [
+          {
+            "filename": "ccm_assembly_defect_01.png",
+            "source": "GitHub - pem-fuelcell-9k dataset",
+            "license": "MIT",
+            "url": "https://github.com/Reckonchamp12/pem-fuelcell-9k",
+            "description": "SEM image showing CCM assembly defects in PEM fuel cell"
+          }
+        ]
+      }
+    },
+    "subgasket_application": {
+      "description": "Subgasket application process defects",
+      "defects": {
+        "position_error": [
+          {
+            "filename": "subgasket_position_error_01.png",
+            "source": "Picsum Photos (placeholder)",
+            "license": "Public Domain",
+            "url": "https://picsum.photos",
+            "description": "Placeholder image for subgasket position error"
+          }
+        ],
+        "adhesion_failure": [
+          {
+            "filename": "subgasket_adhesion_01.png",
+            "source": "Picsum Photos (placeholder)",
+            "license": "Public Domain",
+            "url": "https://picsum.photos",
+            "description": "Placeholder image for subgasket adhesion failure"
+          }
+        ],
+        "thickness_variation": [
+          {
+            "filename": "subgasket_thickness_01.png",
+            "source": "Picsum Photos (placeholder)",
+            "license": "Public Domain",
+            "url": "https://picsum.photos",
+            "description": "Placeholder image for subgasket thickness variation"
+          }
+        ],
+        "coverage_gaps": [
+          {
+            "filename": "subgasket_coverage_01.png",
+            "source": "Picsum Photos (placeholder)",
+            "license": "Public Domain",
+            "url": "https://picsum.photos",
+            "description": "Placeholder image for subgasket coverage gaps"
+          }
+        ],
+        "excess_material": [
+          {
+            "filename": "subgasket_excess_01.png",
+            "source": "Picsum Photos (placeholder)",
+            "license": "Public Domain",
+            "url": "https://picsum.photos",
+            "description": "Placeholder image for subgasket excess material"
+          }
+        ],
+        "contamination": [
+          {
+            "filename": "subgasket_contamination_01.png",
+            "source": "Picsum Photos (placeholder)",
+            "license": "Public Domain",
+            "url": "https://picsum.photos",
+            "description": "Placeholder image for subgasket contamination"
+          }
+        ]
+      }
+    },
+    "mea_assembly": {
+      "description": "Membrane Electrode Assembly defects",
+      "defects": {
+        "ccm_gdl_misalignment": [
+          {
+            "filename": "mea_ccm_gdl_misalignment_01.png",
+            "source": "Picsum Photos (placeholder)",
+            "license": "Public Domain",
+            "url": "https://picsum.photos",
+            "description": "Placeholder image for CCM-GDL misalignment"
+          }
+        ],
+        "poor_contact": [
+          {
+            "filename": "mea_poor_contact_01.png",
+            "source": "Picsum Photos (placeholder)",
+            "license": "Public Domain",
+            "url": "https://picsum.photos",
+            "description": "Placeholder image for MEA poor contact"
+          }
+        ],
+        "seal_defects": [
+          {
+            "filename": "mea_seal_defect_01.png",
+            "source": "Picsum Photos (placeholder)",
+            "license": "Public Domain",
+            "url": "https://picsum.photos",
+            "description": "Placeholder image for MEA seal defects"
+          }
+        ],
+        "gdl_damage": [
+          {
+            "filename": "mea_gdl_damage_01.png",
+            "source": "Picsum Photos (placeholder)",
+            "license": "Public Domain",
+            "url": "https://picsum.photos",
+            "description": "Placeholder image for GDL damage"
+          }
+        ],
+        "foreign_particles": [
+          {
+            "filename": "mea_foreign_particles_01.png",
+            "source": "Picsum Photos (placeholder)",
+            "license": "Public Domain",
+            "url": "https://picsum.photos",
+            "description": "Placeholder image for foreign particles in MEA"
+          }
+        ],
+        "warping": [
+          {
+            "filename": "mea_warping_01.png",
+            "source": "Picsum Photos (placeholder)",
+            "license": "Public Domain",
+            "url": "https://picsum.photos",
+            "description": "Placeholder image for MEA warping"
+          }
+        ],
+        "edge_compression": [
+          {
+            "filename": "mea_edge_compression_01.png",
+            "source": "Picsum Photos (placeholder)",
+            "license": "Public Domain",
+            "url": "https://picsum.photos",
+            "description": "Placeholder image for MEA edge compression"
+          }
+        ],
+        "general_defects": [
+          {
+            "filename": "mea_assembly_defect_01.png",
+            "source": "GitHub - pem-fuelcell-9k dataset",
+            "license": "MIT",
+            "url": "https://github.com/Reckonchamp12/pem-fuelcell-9k",
+            "description": "SEM image showing MEA assembly defects in PEM fuel cell"
+          }
+        ]
+      }
+    }
+  },
+  "data_sources": {
+    "github": {
+      "pem_fuelcell_9k": {
+        "name": "PEM Fuel Cell 9K Dataset",
+        "url": "https://github.com/Reckonchamp12/pem-fuelcell-9k",
+        "license": "MIT",
+        "description": "Physically plausible SEM image dataset for defect localization in polymer electrolyte fuel cells",
+        "images_used": [
+          "coating_defect_01.png",
+          "coating_defect_02.png",
+          "ccm_assembly_defect_01.png",
+          "mea_assembly_defect_01.png"
+        ]
+      }
+    },
+    "placeholder": {
+      "picsum_photos": {
+        "name": "Picsum Photos",
+        "url": "https://picsum.photos",
+        "license": "Public Domain",
+        "description": "Random placeholder images for defect categories without specific fuel cell imagery",
+        "note": "These are generic placeholder images and should be replaced with actual fuel cell defect images from manufacturing sources"
+      }
+    }
+  },
+  "recommended_sources_for_replacement": [
+    {
+      "source": "Wikimedia Commons",
+      "url": "https://commons.wikimedia.org/wiki/Category:Fuel_cells",
+      "license": "CC0/CC BY",
+      "note": "Rate-limited during download; images should be downloaded manually"
+    },
+    {
+      "source": "Nature Energy",
+      "url": "https://www.nature.com/nenergy/",
+      "license": "CC BY (Open Access articles)",
+      "note": "Academic papers on fuel cell technology with defect imagery"
+    },
+    {
+      "source": "Hydrogen Energy Journal",
+      "url": "https://www.sciencedirect.com/journal/international-journal-of-hydrogen-energy",
+      "license": "Varies",
+      "note": "Academic papers on hydrogen fuel cell manufacturing"
+    },
+    {
+      "source": "Fuel Cell Technology Publications",
+      "url": "https://www.sciencedirect.com/journal/journal-of-power-sources",
+      "license": "Varies",
+      "note": "Journal of Power Sources - fuel cell research"
+    }
+  ],
+  "notes": [
+    "4 images are actual PEM fuel cell SEM defect images from the GitHub pem-fuelcell-9k dataset (MIT License)",
+    "27 images are placeholders from Picsum Photos (Public Domain) to represent defect categories",
+    "Placeholder images should be replaced with actual manufacturing defect photos when available",
+    "All images are named according to the requested naming convention: {process}_{defect}_{number}.png"
+  ]
+}

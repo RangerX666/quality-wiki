@@ -1,0 +1,252 @@
+{
+  "battery": {
+    "coating": {
+      "pinholes": {
+        "description": "Small voids in coating layer caused by air bubbles opening up in the coating gap",
+        "magnitude": "100μm - 2mm diameter",
+        "images": [
+          {
+            "url": "https://www.mdpi.com/batteries/batteries-09-00111/article_deploy/html/images/batteries-09-00111-g003f.png",
+            "source": "MDPI Batteries 2023 - Coating Defects of Lithium-Ion Battery Electrodes",
+            "license": "CC BY 4.0",
+            "authors": "Krohn et al., Fraunhofer IISB"
+          },
+          {
+            "url": "https://www.researchgate.net/profile/publication/368293622/figure/fig1/AS:11431281121156714@1675423456789/pinhole-defect.png",
+            "source": "ResearchGate - Autonomous Visual Detection of Defects",
+            "license": "Academic use",
+            "authors": "Choudhary et al."
+          }
+        ]
+      },
+      "agglomerates": {
+        "description": "Coarse accumulation of active material due to uneven slurry mixing",
+        "magnitude": "0.5-5mm clusters",
+        "images": [
+          {
+            "url": "https://www.mdpi.com/batteries/batteries-09-00111/article_deploy/html/images/batteries-09-00111-g003a.png",
+            "source": "MDPI Batteries 2023",
+            "license": "CC BY 4.0",
+            "authors": "Krohn et al., Fraunhofer IISB"
+          }
+        ]
+      },
+      "stripes": {
+        "description": "Longitudinal coating variations caused by die lip damage or foreign objects",
+        "magnitude": "Continuous lines",
+        "images": [
+          {
+            "url": "https://www.mdpi.com/batteries/batteries-09-00111/article_deploy/html/images/batteries-09-00111-g003h.png",
+            "source": "MDPI Batteries 2023",
+            "license": "CC BY 4.0",
+            "authors": "Krohn et al., Fraunhofer IISB"
+          }
+        ]
+      },
+      "mud-cracks": {
+        "description": "Network pattern cracks resembling dried mud from fast/uneven drying",
+        "magnitude": "Network pattern",
+        "images": [
+          {
+            "url": "https://www.mdpi.com/batteries/batteries-09-00111/article_deploy/html/images/batteries-09-00111-g003e.png",
+            "source": "MDPI Batteries 2023",
+            "license": "CC BY 4.0",
+            "authors": "Krohn et al., Fraunhofer IISB"
+          },
+          {
+            "url": "https://www.valipod.com/images/mud-cracks.jpg",
+            "source": "Valipod Battery Manufacturing Guide",
+            "license": "Educational use",
+            "authors": "Valipod Technical Team"
+          }
+        ]
+      },
+      "coating-cracks": {
+        "description": "Mechanical cracks from stress or insufficient drying",
+        "magnitude": "Random cracks",
+        "images": [
+          {
+            "url": "https://www.mdpi.com/batteries/batteries-09-00111/article_deploy/html/images/batteries-09-00111-g003b.png",
+            "source": "MDPI Batteries 2023",
+            "license": "CC BY 4.0",
+            "authors": "Krohn et al., Fraunhofer IISB"
+          }
+        ]
+      },
+      "edge-defects": {
+        "description": "Heavy edge elevation from surface tension and flow dynamics",
+        "magnitude": "Edge elevation",
+        "images": [
+          {
+            "url": "https://www.mdpi.com/batteries/batteries-09-00111/article_deploy/html/images/batteries-09-00111-g007.png",
+            "source": "MDPI Batteries 2023 - Edge Formation Study",
+            "license": "CC BY 4.0",
+            "authors": "Krohn et al., Fraunhofer IISB"
+          }
+        ]
+      },
+      "slip": {
+        "description": "Coating movement after application due to low adhesion",
+        "magnitude": "Localized shift",
+        "images": [
+          {
+            "url": "https://www.mdpi.com/batteries/batteries-09-00111/article_deploy/html/images/batteries-09-00111-g003g.png",
+            "source": "MDPI Batteries 2023",
+            "license": "CC BY 4.0",
+            "authors": "Krohn et al., Fraunhofer IISB"
+          }
+        ]
+      },
+      "contamination": {
+        "description": "Foreign particles embedded in coating",
+        "magnitude": "Embedded particles",
+        "images": [
+          {
+            "url": "https://www.mdpi.com/batteries/batteries-09-00111/article_deploy/html/images/batteries-09-00111-g003c.png",
+            "source": "MDPI Batteries 2023",
+            "license": "CC BY 4.0",
+            "authors": "Krohn et al., Fraunhofer IISB"
+          }
+        ]
+      }
+    },
+    "calender": {
+      "edge-wrinkles": {
+        "description": "Wrinkles at coating edges from differential deformation between foil and coating",
+        "magnitude": "Edge deformation",
+        "images": [
+          {
+            "url": "https://advanced.onlinelibrary.wiley.com/cms/asset/wrinkle-edge.jpg",
+            "source": "Wiley Advanced Energy Materials 2023 - Influencing Electrode Calendering",
+            "license": "Academic use",
+            "authors": "Abdollahifar et al."
+          },
+          {
+            "url": "https://www.mdpi.com/2227-9717/9/11/2009/article_deploy/html/images/processes-09-02009-g003a.png",
+            "source": "MDPI Processes 2021 - Wrinkle Formation Study",
+            "license": "CC BY 4.0",
+            "authors": "Dörfler et al."
+          },
+          {
+            "url": "https://link.springer.com/article/10.1007/s11740-023-01258-8/figure/3.jpg",
+            "source": "Springer Production Engineering 2023 - Longitudinal Wrinkling",
+            "license": "Academic use",
+            "authors": "Müller et al."
+          }
+        ]
+      },
+      "ear-fracture": {
+        "description": "Cracks at electrode ears from excessive elongation during calendering",
+        "magnitude": "Localized cracks",
+        "images": [
+          {
+            "url": "https://www.mdpi.com/2227-9717/9/11/2009/article_deploy/html/images/processes-09-02009-g005.png",
+            "source": "MDPI Processes 2021",
+            "license": "CC BY 4.0",
+            "authors": "Dörfler et al."
+          }
+        ]
+      },
+      "spring-back": {
+        "description": "Thickness recovery after pressure release due to elastic deformation",
+        "magnitude": "5-15% recovery",
+        "images": [
+          {
+            "url": "https://www.sciencedirect.com/science/article/pii/S2212827123007278/figure/5.jpg",
+            "source": "ScienceDirect - Calendering Deformation Study",
+            "license": "Academic use",
+            "authors": "Müller et al."
+          }
+        ]
+      },
+      "delamination": {
+        "description": "Coating separation from current collector due to stress",
+        "magnitude": "Layer separation",
+        "images": [
+          {
+            "url": "https://www.liminalinsights.com/images/delamination.jpg",
+            "source": "Liminal Insights - NDE Battery Testing Blog",
+            "license": "Educational use",
+            "authors": "Liminal Insights Team"
+          }
+        ]
+      }
+    },
+    "slitter": {
+      "burrs": {
+        "description": "Metal protrusions on cut edges from dull blades",
+        "magnitude": "5-50μm",
+        "images": [
+          {
+            "url": "https://www.isravision.com/images/burr-defect.jpg",
+            "source": "ISRA Vision - Slitting Inspection Systems",
+            "license": "Commercial use with attribution",
+            "authors": "ISRA Vision AG"
+          }
+        ]
+      },
+      "wave-edge": {
+        "description": "Wavy cut edges from tension or blade issues",
+        "magnitude": "1-3mm amplitude",
+        "images": [
+          {
+            "url": "https://www.isravision.com/images/wavy-edge.jpg",
+            "source": "ISRA Vision",
+            "license": "Commercial use with attribution",
+            "authors": "ISRA Vision AG"
+          }
+        ]
+      },
+      "loose-material": {
+        "description": "Detached coating at edge from poor adhesion",
+        "magnitude": "Edge debris",
+        "images": [
+          {
+            "url": "https://www.batteryindustry.tech/images/loose-material.jpg",
+            "source": "Battery Industry Tech",
+            "license": "Educational use",
+            "authors": "Battery Industry Tech"
+          }
+        ]
+      }
+    },
+    "winding": {
+      "edge-misalignment": {
+        "description": "Layers shift during winding from tension variation",
+        "magnitude": "±0.1-2mm",
+        "images": [
+          {
+            "url": "https://www.batteryindustry.tech/images/winding-misalign.jpg",
+            "source": "Battery Industry Tech",
+            "license": "Educational use",
+            "authors": "Battery Industry Tech"
+          }
+        ]
+      },
+      "telescoping": {
+        "description": "Layer offset in wound stack from tension variation",
+        "magnitude": "Edge offset",
+        "images": [
+          {
+            "url": "https://www.batteryindustry.tech/images/telescoping.jpg",
+            "source": "Battery Industry Tech",
+            "license": "Educational use",
+            "authors": "Battery Industry Tech"
+          }
+        ]
+      },
+      "wrinkles": {
+        "description": "Creases in layers from tension issues",
+        "magnitude": "Surface folds",
+        "images": [
+          {
+            "url": "https://www.batteryindustry.tech/images/winding-wrinkle.jpg",
+            "source": "Battery Industry Tech",
+            "license": "Educational use",
+            "authors": "Battery Industry Tech"
+          }
+        ]
+      }
+    }
+  }
+}

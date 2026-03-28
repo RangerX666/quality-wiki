@@ -1,0 +1,8 @@
+{
+  "subdomain": "wiki",
+  "source_folder": "quality-wiki",
+  "auth_required": true,
+  "auth_user": "ranger",
+  "auth_pass": "wiki2024!",
+  "ssl": true
+}

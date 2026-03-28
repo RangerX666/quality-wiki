@@ -1,0 +1,463 @@
+{
+  "metadata": {
+    "description": "Synthetic battery defect images for educational purposes",
+    "license": "MIT",
+    "generated": "2026-03-11",
+    "note": "These are simulated defects for educational/training purposes. Real battery defect images should be sourced from manufacturers or academic datasets like CoatingVision (Figshare), MDPI papers, or industry partners."
+  },
+  "images": [
+    {
+      "filename": "coating_pinholes_1.png",
+      "process": "coating",
+      "defect": "pinholes",
+      "source": "Synthetic - Generated for educational purposes",
+      "license": "MIT",
+      "authors": "OpenClaw",
+      "description": "Simulated pinholes defect in coating process"
+    },
+    {
+      "filename": "coating_pinholes_2.png",
+      "process": "coating",
+      "defect": "pinholes",
+      "source": "Synthetic - Generated for educational purposes",
+      "license": "MIT",
+      "authors": "OpenClaw",
+      "description": "Simulated pinholes defect in coating process"
+    },
+    {
+      "filename": "coating_pinholes_3.png",
+      "process": "coating",
+      "defect": "pinholes",
+      "source": "Synthetic - Generated for educational purposes",
+      "license": "MIT",
+      "authors": "OpenClaw",
+      "description": "Simulated pinholes defect in coating process"
+    },
+    {
+      "filename": "coating_agglomerates_1.png",
+      "process": "coating",
+      "defect": "agglomerates",
+      "source": "Synthetic - Generated for educational purposes",
+      "license": "MIT",
+      "authors": "OpenClaw",
+      "description": "Simulated agglomerates defect in coating process"
+    },
+    {
+      "filename": "coating_agglomerates_2.png",
+      "process": "coating",
+      "defect": "agglomerates",
+      "source": "Synthetic - Generated for educational purposes",
+      "license": "MIT",
+      "authors": "OpenClaw",
+      "description": "Simulated agglomerates defect in coating process"
+    },
+    {
+      "filename": "coating_agglomerates_3.png",
+      "process": "coating",
+      "defect": "agglomerates",
+      "source": "Synthetic - Generated for educational purposes",
+      "license": "MIT",
+      "authors": "OpenClaw",
+      "description": "Simulated agglomerates defect in coating process"
+    },
+    {
+      "filename": "coating_stripes_1.png",
+      "process": "coating",
+      "defect": "stripes",
+      "source": "Synthetic - Generated for educational purposes",
+      "license": "MIT",
+      "authors": "OpenClaw",
+      "description": "Simulated stripes defect in coating process"
+    },
+    {
+      "filename": "coating_stripes_2.png",
+      "process": "coating",
+      "defect": "stripes",
+      "source": "Synthetic - Generated for educational purposes",
+      "license": "MIT",
+      "authors": "OpenClaw",
+      "description": "Simulated stripes defect in coating process"
+    },
+    {
+      "filename": "coating_mud-cracks_1.png",
+      "process": "coating",
+      "defect": "mud-cracks",
+      "source": "Synthetic - Generated for educational purposes",
+      "license": "MIT",
+      "authors": "OpenClaw",
+      "description": "Simulated mud-cracks defect in coating process"
+    },
+    {
+      "filename": "coating_mud-cracks_2.png",
+      "process": "coating",
+      "defect": "mud-cracks",
+      "source": "Synthetic - Generated for educational purposes",
+      "license": "MIT",
+      "authors": "OpenClaw",
+      "description": "Simulated mud-cracks defect in coating process"
+    },
+    {
+      "filename": "coating_coating-cracks_1.png",
+      "process": "coating",
+      "defect": "coating-cracks",
+      "source": "Synthetic - Generated for educational purposes",
+      "license": "MIT",
+      "authors": "OpenClaw",
+      "description": "Simulated coating-cracks defect in coating process"
+    },
+    {
+      "filename": "coating_coating-cracks_2.png",
+      "process": "coating",
+      "defect": "coating-cracks",
+      "source": "Synthetic - Generated for educational purposes",
+      "license": "MIT",
+      "authors": "OpenClaw",
+      "description": "Simulated coating-cracks defect in coating process"
+    },
+    {
+      "filename": "coating_edge-defects_1.png",
+      "process": "coating",
+      "defect": "edge-defects",
+      "source": "Synthetic - Generated for educational purposes",
+      "license": "MIT",
+      "authors": "OpenClaw",
+      "description": "Simulated edge-defects defect in coating process"
+    },
+    {
+      "filename": "coating_edge-defects_2.png",
+      "process": "coating",
+      "defect": "edge-defects",
+      "source": "Synthetic - Generated for educational purposes",
+      "license": "MIT",
+      "authors": "OpenClaw",
+      "description": "Simulated edge-defects defect in coating process"
+    },
+    {
+      "filename": "coating_contamination_1.png",
+      "process": "coating",
+      "defect": "contamination",
+      "source": "Synthetic - Generated for educational purposes",
+      "license": "MIT",
+      "authors": "OpenClaw",
+      "description": "Simulated contamination defect in coating process"
+    },
+    {
+      "filename": "coating_contamination_2.png",
+      "process": "coating",
+      "defect": "contamination",
+      "source": "Synthetic - Generated for educational purposes",
+      "license": "MIT",
+      "authors": "OpenClaw",
+      "description": "Simulated contamination defect in coating process"
+    },
+    {
+      "filename": "coating_contamination_3.png",
+      "process": "coating",
+      "defect": "contamination",
+      "source": "Synthetic - Generated for educational purposes",
+      "license": "MIT",
+      "authors": "OpenClaw",
+      "description": "Simulated contamination defect in coating process"
+    },
+    {
+      "filename": "calender_edge-wrinkles_1.png",
+      "process": "calender",
+      "defect": "edge-wrinkles",
+      "source": "Synthetic - Generated for educational purposes",
+      "license": "MIT",
+      "authors": "OpenClaw",
+      "description": "Simulated edge-wrinkles defect in calender process"
+    },
+    {
+      "filename": "calender_edge-wrinkles_2.png",
+      "process": "calender",
+      "defect": "edge-wrinkles",
+      "source": "Synthetic - Generated for educational purposes",
+      "license": "MIT",
+      "authors": "OpenClaw",
+      "description": "Simulated edge-wrinkles defect in calender process"
+    },
+    {
+      "filename": "calender_edge-wrinkles_3.png",
+      "process": "calender",
+      "defect": "edge-wrinkles",
+      "source": "Synthetic - Generated for educational purposes",
+      "license": "MIT",
+      "authors": "OpenClaw",
+      "description": "Simulated edge-wrinkles defect in calender process"
+    },
+    {
+      "filename": "calender_delamination_1.png",
+      "process": "calender",
+      "defect": "delamination",
+      "source": "Synthetic - Generated for educational purposes",
+      "license": "MIT",
+      "authors": "OpenClaw",
+      "description": "Simulated delamination defect in calender process"
+    },
+    {
+      "filename": "calender_delamination_2.png",
+      "process": "calender",
+      "defect": "delamination",
+      "source": "Synthetic - Generated for educational purposes",
+      "license": "MIT",
+      "authors": "OpenClaw",
+      "description": "Simulated delamination defect in calender process"
+    },
+    {
+      "filename": "calender_delamination_3.png",
+      "process": "calender",
+      "defect": "delamination",
+      "source": "Synthetic - Generated for educational purposes",
+      "license": "MIT",
+      "authors": "OpenClaw",
+      "description": "Simulated delamination defect in calender process"
+    },
+    {
+      "filename": "slitter_burrs_1.png",
+      "process": "slitter",
+      "defect": "burrs",
+      "source": "Synthetic - Generated for educational purposes",
+      "license": "MIT",
+      "authors": "OpenClaw",
+      "description": "Simulated burrs defect in slitter process"
+    },
+    {
+      "filename": "slitter_burrs_2.png",
+      "process": "slitter",
+      "defect": "burrs",
+      "source": "Synthetic - Generated for educational purposes",
+      "license": "MIT",
+      "authors": "OpenClaw",
+      "description": "Simulated burrs defect in slitter process"
+    },
+    {
+      "filename": "slitter_burrs_3.png",
+      "process": "slitter",
+      "defect": "burrs",
+      "source": "Synthetic - Generated for educational purposes",
+      "license": "MIT",
+      "authors": "OpenClaw",
+      "description": "Simulated burrs defect in slitter process"
+    },
+    {
+      "filename": "stacking_misalignment_1.png",
+      "process": "stacking",
+      "defect": "misalignment",
+      "source": "Synthetic - Generated for educational purposes",
+      "license": "MIT",
+      "authors": "OpenClaw",
+      "description": "Simulated misalignment defect in stacking process"
+    },
+    {
+      "filename": "stacking_misalignment_2.png",
+      "process": "stacking",
+      "defect": "misalignment",
+      "source": "Synthetic - Generated for educational purposes",
+      "license": "MIT",
+      "authors": "OpenClaw",
+      "description": "Simulated misalignment defect in stacking process"
+    },
+    {
+      "filename": "stacking_misalignment_3.png",
+      "process": "stacking",
+      "defect": "misalignment",
+      "source": "Synthetic - Generated for educational purposes",
+      "license": "MIT",
+      "authors": "OpenClaw",
+      "description": "Simulated misalignment defect in stacking process"
+    },
+    {
+      "filename": "stacking_foreign-particles_1.png",
+      "process": "stacking",
+      "defect": "foreign-particles",
+      "source": "Synthetic - Generated for educational purposes",
+      "license": "MIT",
+      "authors": "OpenClaw",
+      "description": "Simulated foreign-particles defect in stacking process"
+    },
+    {
+      "filename": "stacking_foreign-particles_2.png",
+      "process": "stacking",
+      "defect": "foreign-particles",
+      "source": "Synthetic - Generated for educational purposes",
+      "license": "MIT",
+      "authors": "OpenClaw",
+      "description": "Simulated foreign-particles defect in stacking process"
+    },
+    {
+      "filename": "stacking_foreign-particles_3.png",
+      "process": "stacking",
+      "defect": "foreign-particles",
+      "source": "Synthetic - Generated for educational purposes",
+      "license": "MIT",
+      "authors": "OpenClaw",
+      "description": "Simulated foreign-particles defect in stacking process"
+    },
+    {
+      "filename": "winding_wrinkles_1.png",
+      "process": "winding",
+      "defect": "wrinkles",
+      "source": "Synthetic - Generated for educational purposes",
+      "license": "MIT",
+      "authors": "OpenClaw",
+      "description": "Simulated wrinkles defect in winding process"
+    },
+    {
+      "filename": "winding_wrinkles_2.png",
+      "process": "winding",
+      "defect": "wrinkles",
+      "source": "Synthetic - Generated for educational purposes",
+      "license": "MIT",
+      "authors": "OpenClaw",
+      "description": "Simulated wrinkles defect in winding process"
+    },
+    {
+      "filename": "winding_wrinkles_3.png",
+      "process": "winding",
+      "defect": "wrinkles",
+      "source": "Synthetic - Generated for educational purposes",
+      "license": "MIT",
+      "authors": "OpenClaw",
+      "description": "Simulated wrinkles defect in winding process"
+    },
+    {
+      "filename": "winding_delamination_1.png",
+      "process": "winding",
+      "defect": "delamination",
+      "source": "Synthetic - Generated for educational purposes",
+      "license": "MIT",
+      "authors": "OpenClaw",
+      "description": "Simulated delamination defect in winding process"
+    },
+    {
+      "filename": "winding_delamination_2.png",
+      "process": "winding",
+      "defect": "delamination",
+      "source": "Synthetic - Generated for educational purposes",
+      "license": "MIT",
+      "authors": "OpenClaw",
+      "description": "Simulated delamination defect in winding process"
+    },
+    {
+      "filename": "notching_burrs_1.png",
+      "process": "notching",
+      "defect": "burrs",
+      "source": "Synthetic - Generated for educational purposes",
+      "license": "MIT",
+      "authors": "OpenClaw",
+      "description": "Simulated burrs defect in notching process"
+    },
+    {
+      "filename": "notching_burrs_2.png",
+      "process": "notching",
+      "defect": "burrs",
+      "source": "Synthetic - Generated for educational purposes",
+      "license": "MIT",
+      "authors": "OpenClaw",
+      "description": "Simulated burrs defect in notching process"
+    },
+    {
+      "filename": "notching_position-error_1.png",
+      "process": "notching",
+      "defect": "position-error",
+      "source": "Synthetic - Generated for educational purposes",
+      "license": "MIT",
+      "authors": "OpenClaw",
+      "description": "Simulated position-error defect in notching process"
+    },
+    {
+      "filename": "notching_position-error_2.png",
+      "process": "notching",
+      "defect": "position-error",
+      "source": "Synthetic - Generated for educational purposes",
+      "license": "MIT",
+      "authors": "OpenClaw",
+      "description": "Simulated position-error defect in notching process"
+    },
+    {
+      "filename": "z-folding_misalignment_1.png",
+      "process": "z-folding",
+      "defect": "misalignment",
+      "source": "Synthetic - Generated for educational purposes",
+      "license": "MIT",
+      "authors": "OpenClaw",
+      "description": "Simulated misalignment defect in z-folding process"
+    },
+    {
+      "filename": "z-folding_misalignment_2.png",
+      "process": "z-folding",
+      "defect": "misalignment",
+      "source": "Synthetic - Generated for educational purposes",
+      "license": "MIT",
+      "authors": "OpenClaw",
+      "description": "Simulated misalignment defect in z-folding process"
+    },
+    {
+      "filename": "z-folding_delamination_1.png",
+      "process": "z-folding",
+      "defect": "delamination",
+      "source": "Synthetic - Generated for educational purposes",
+      "license": "MIT",
+      "authors": "OpenClaw",
+      "description": "Simulated delamination defect in z-folding process"
+    },
+    {
+      "filename": "z-folding_delamination_2.png",
+      "process": "z-folding",
+      "defect": "delamination",
+      "source": "Synthetic - Generated for educational purposes",
+      "license": "MIT",
+      "authors": "OpenClaw",
+      "description": "Simulated delamination defect in z-folding process"
+    },
+    {
+      "filename": "battery_pexels_01.jpg",
+      "source": "Pexels",
+      "license": "Pexels License",
+      "author": "Pexels",
+      "process": "reference",
+      "defect": "none",
+      "description": "Real battery image for reference"
+    },
+    {
+      "filename": "battery_pexels_02.jpg",
+      "source": "Pexels",
+      "license": "Pexels License",
+      "author": "Pexels",
+      "process": "reference",
+      "defect": "none",
+      "description": "Real battery image for reference"
+    },
+    {
+      "filename": "battery_pexels_03.jpg",
+      "source": "Pexels",
+      "license": "Pexels License",
+      "author": "Pexels",
+      "process": "reference",
+      "defect": "none",
+      "description": "Real battery image for reference"
+    }
+  ],
+  "external_sources": [
+    {
+      "name": "CoatingVision Dataset",
+      "url": "https://doi.org/10.6084/m9.figshare.29260121.v1",
+      "description": "Comprehensive coating defect dataset including battery electrode coating defects",
+      "authors": "Sampath et al.",
+      "license": "CC BY 4.0"
+    },
+    {
+      "name": "MDPI Batteries Journal",
+      "url": "https://www.mdpi.com/journal/batteries",
+      "description": "Open access battery research with defect images",
+      "license": "CC BY 4.0"
+    },
+    {
+      "name": "Nature Scientific Data - CoatingVision",
+      "url": "https://www.nature.com/articles/s41597-025-06419-1",
+      "description": "Article describing the CoatingVision dataset",
+      "license": "CC BY 4.0"
+    }
+  ]
+}

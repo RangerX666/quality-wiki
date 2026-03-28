@@ -1,0 +1,130 @@
+{
+  "industries": {
+    "print-packaging": {
+      "name": "Print & Packaging",
+      "icon": "🖨️",
+      "processes": {
+        "flexo-printing": {
+          "name": "Flexo Printing",
+          "parameters": ["Dot Gain", "Registration", "Density", "Trap", "Color Consistency"],
+          "defects": [
+            {"name": "Excessive Dot Gain", "frequency": "high", "description": "Dots appear larger than intended, causing images to look darker and less defined", "magnitude": "5-30% increase", "causes": ["Excessive pressure", "Swollen plates", "High ink viscosity"]},
+            {"name": "Gear Marks", "frequency": "high", "description": "Alternating dark and light lines perpendicular to web direction", "magnitude": "Regular spacing pattern", "causes": ["Worn gears", "Improper meshing", "Inadequate lubrication"]},
+            {"name": "Halo Effect", "frequency": "high", "description": "Ink extends beyond intended print area creating a shadow/halo", "magnitude": "0.5-2mm beyond edge", "causes": ["Excessive pressure", "Cylinder speed mismatch"]},
+            {"name": "Feathering", "frequency": "medium", "description": "Uneven ink edges with hairlike projections", "magnitude": "0.1-0.5mm edge extension", "causes": ["Excessive pressure", "Ink too runny", "Poor substrate compatibility"]},
+            {"name": "Doughnuts", "frequency": "medium", "description": "Distorted screen dots with blank centers", "magnitude": "Center void in dots", "causes": ["Plate swelling", "Aggressive solvents", "Cylinder expansion"]},
+            {"name": "Skip Out", "frequency": "medium", "description": "Missing sections or areas with too light ink", "magnitude": "Localized areas", "causes": ["Uneven contact", "Vibration", "Movement interference"]},
+            {"name": "Misregistration", "frequency": "high", "description": "Color layers misaligned creating halos or gaps", "magnitude": "0.1-1mm offset", "causes": ["Plate mounting errors", "Unstable web tension", "Mechanical issues"]},
+            {"name": "Pinholing", "frequency": "medium", "description": "Small unprinted dots within solid areas", "magnitude": "0.1-1mm diameter", "causes": ["Low surface tension", "Dirty anilox", "High ink viscosity"]},
+            {"name": "Dirty Print", "frequency": "high", "description": "Unwanted ink in non-print areas", "magnitude": "Scattered spots", "causes": ["Plate swelling", "Ink contamination", "Poor wiping"]},
+            {"name": "Ghosting", "frequency": "low", "description": "Faint repeated image in solid areas", "magnitude": "10-50% of original intensity", "causes": ["Anilox recharge issues", "Fast ink drying", "High viscosity"]},
+            {"name": "Mottled Image", "frequency": "medium", "description": "Uneven color distribution with blotchy appearance", "magnitude": "Area-wide variation", "causes": ["Inconsistent ink transfer", "Plate issues", "Substrate problems"]},
+            {"name": "Ink Foaming", "frequency": "low", "description": "Bubbles in ink film", "magnitude": "Tiny bubbles", "causes": ["Excessive agitation", "Pump cavitation", "Poor defoaming"]}
+          ]
+        },
+        "rotogravure": {
+          "name": "Rotogravure Printing",
+          "parameters": ["Cell Depth", "Doctor Blade Pressure", "Ink Viscosity", "Drying", "Registration"],
+          "defects": [
+            {"name": "Doctor Lines", "frequency": "high", "description": "Parallel lines in machine direction from doctor blade", "magnitude": "Continuous lines", "causes": ["Blade wear", "Improper blade angle", "Contamination"]},
+            {"name": "Cell Voids", "frequency": "high", "description": "Unfilled cells creating light spots", "magnitude": "Individual cells", "causes": ["Low cell volume", "High ink viscosity", "Poor wetting"]},
+            {"name": "Scratches", "frequency": "high", "description": "Fine lines from cylinder damage", "magnitude": "μm to mm depth", "causes": ["Cylinder damage", "Foreign particles", "Improper handling"]},
+            {"name": "Banding", "frequency": "medium", "description": "Periodic density variations", "magnitude": "Regular spacing", "causes": ["Cylinder eccentricity", "Vibration", "Bearing wear"]},
+            {"name": "Streaks", "frequency": "medium", "description": "Longitudinal lines in print direction", "magnitude": "Continuous lines", "causes": ["Dirty doctor blade", "Cylinder defects", "Ink contamination"]},
+            {"name": "Mottle", "frequency": "medium", "description": "Uneven density in solid areas", "magnitude": "Area variation", "causes": ["Inconsistent cell depth", "Ink issues", "Cylinder wear"]},
+            {"name": "Hazing", "frequency": "low", "description": "Overall reduced print density", "magnitude": "5-20% reduction", "causes": ["Worn cylinder", "Wrong cell geometry", "Ink formulation"]},
+            {"name": "Color Variation", "frequency": "high", "description": "Inconsistent color across web or job", "magnitude": "ΔE > 2", "causes": ["Ink viscosity changes", "Temperature", "Solvent evaporation"]},
+            {"name": "Set-off", "frequency": "medium", "description": "Ink transfer to back of substrate", "magnitude": "Partial transfer", "causes": ["Insufficient drying", "Stacking pressure", "Ink tack"]},
+            {"name": "Water Marking", "frequency": "low", "description": "Water droplets affecting print", "magnitude": "Localized spots", "causes": ["Condensation", "Humidity", "Temperature differential"]}
+          ]
+        },
+        "slitting": {
+          "name": "Slitting",
+          "parameters": ["Slit Width", "Edge Quality", "Tension", "Burrs", "Register"],
+          "defects": [
+            {"name": "Burrs", "frequency": "high", "description": "Rough edges with protruding material", "magnitude": "10-100μm height", "causes": ["Dull blades", "Wrong blade angle", "Excessive speed"]},
+            {"name": "Edge Curl", "frequency": "high", "description": "Curled edges after slitting", "magnitude": "1-10mm curl", "causes": ["Excessive tension", "Blade pressure", "Material stress"]},
+            {"name": "Die Lines", "frequency": "medium", "description": "Scratches along slit edge", "magnitude": "Surface marks", "causes": ["Dirty blades", "Improper lubrication", "Contamination"]},
+            {"name": "Wavy Edges", "frequency": "medium", "description": "Irregular edge with wave pattern", "magnitude": "1-5mm amplitude", "causes": ["Vibration", "Tension fluctuations", "Blade wear"]},
+            {"name": "Fractured Edges", "frequency": "medium", "description": "Cracked or broken edges", "magnitude": "Edge cracks", "causes": ["Brittle material", "Too much pressure", "Wrong blade type"]},
+            {"name": "Width Variation", "frequency": "high", "description": "Inconsistent slit width", "magnitude": "±0.1-2mm", "causes": ["Guide misalignment", "Tension issues", "Blade positioning"]},
+            {"name": "Core Damage", "frequency": "low", "description": "Damage to roll core", "magnitude": "Core crushing", "causes": ["Excessive tension", "Improper winding", "Heavy rolls"]},
+            {"name": "Contamination", "frequency": "medium", "description": "Foreign particles on edges", "magnitude": "Surface debris", "causes": ["Dirty environment", "Static", "Poor housekeeping"]},
+            {"name": "Telescoping", "frequency": "low", "description": "Layer shifting in roll", "magnitude": "Edge offset", "causes": ["Tension variation", "Improper winding", "Core issues"]},
+            {"name": "Necking", "frequency": "low", "description": "Reduced width at roll edges", "magnitude": "1-5mm reduction", "causes": ["Tension gradient", "Material creep", "Winding pressure"]}
+          ]
+        },
+        "cast-film": {
+          "name": "Cast Film Extrusion",
+          "parameters": ["Thickness", "Width", "Clarity", "Gloss", "Haze"],
+          "defects": [
+            {"name": "Gels", "frequency": "high", "description": "Small hard particles in film", "magnitude": "0.1-2mm diameter", "causes": ["Unmelted resin", "Contamination", "Degradation"]},
+            {"name": "Fish Eyes", "frequency": "high", "description": "Unmelted spots causing optical defects", "magnitude": "0.5-3mm", "causes": ["Poor melting", "Low temperature", "Resin quality"]},
+            {"name": "Die Lines", "frequency": "high", "description": "Lines in machine direction", "magnitude": "Continuous lines", "causes": ["Die damage", "Contamination", "Carbon buildup"]},
+            {"name": "Thickness Variation", "frequency": "high", "description": "Uneven film thickness", "magnitude": "±5-20%", "causes": ["Die adjustment", "Temperature", "Speed fluctuations"]},
+            {"name": "Wrinkles", "frequency": "medium", "description": "Folds or creases in film", "magnitude": "Localized folds", "causes": ["Improper cooling", "Tension issues", "Alignment"]},
+            {"name": "Haze", "frequency": "medium", "description": "Reduced clarity/foggy appearance", "magnitude": "Haze % increase", "causes": ["Surface roughness", "Additives", "Cooling rate"]},
+            {"name": "Blocking", "frequency": "medium", "description": "Film layers sticking together", "magnitude": "Surface adhesion", "causes": ["High temperature", "No slip agents", "Pressure"]},
+            {"name": "Jelly Fish", "frequency": "low", "description": "Ring-shaped optical defects", "magnitude": "Circular patterns", "causes": ["Melt fracture", "Die design", "Temperature"]},
+            {"name": "Dimples", "frequency": "low", "description": "Small depressions in surface", "magnitude": "0.1-1mm", "causes": ["Air entrapment", "Chill roll issues", "Release problems"]},
+            {"name": "Streaks", "frequency": "medium", "description": "Longitudinal color/shine variations", "magnitude": "Linear defects", "causes": ["Die deposits", "Material variation", "Contamination"]}
+          ]
+        },
+        "blow-film": {
+          "name": "Blow Film Extrusion",
+          "parameters": ["Bubble Stability", "Thickness", "Frost Line", "Layflat", "Gage"],
+          "defects": [
+            {"name": "Bubble Instability", "frequency": "high", "description": "Irregular bubble shape or movement", "magnitude": "Visible oscillation", "causes": ["Air flow", "Temperature", "Die gap"]},
+            {"name": "Gauge Bands", "frequency": "high", "description": "Circumferential thickness variations", "magnitude": "±10-30%", "causes": ["Die gap", "Temperature", "Melt distribution"]},
+            {"name": "Frost Line Variation", "frequency": "medium", "description": "Unstable solidification line", "magnitude": "Vertical movement", "causes": ["Air flow", "Speed", "Temperature"]},
+            {"name": "Pinstriping", "frequency": "medium", "description": "Fine longitudinal lines", "magnitude": "Parallel lines", "causes": ["Die lines", "Melt fracture", "Temperature"]},
+            {"name": "Haze", "frequency": "medium", "description": "Reduced transparency", "magnitude": "Haze increase", "causes": ["Crystallinity", "Cooling rate", "Resin"]},
+            {"name": "Streaks", "frequency": "medium", "description": "Longitudinal defects", "magnitude": "Linear marks", "causes": ["Die contamination", "Degradation", "Colorant issues"]},
+            {"name": "Wrinkles", "frequency": "medium", "description": "Folds in collapsed film", "magnitude": "Surface folds", "causes": ["Collapsing frame", "Tension", "Alignment"]},
+            {"name": "Gels", "frequency": "high", "description": "Unmelted particles", "magnitude": "0.1-2mm", "causes": ["Poor melting", "Contamination", "Resin quality"]},
+            {"name": "Blocking", "frequency": "medium", "description": "Film sticking together", "magnitude": "Layer adhesion", "causes": ["Temperature", "No additives", "Pressure"]},
+            {"name": "Die Buildup", "frequency": "low", "description": "Material deposits on die lips", "magnitude": "Edge buildup", "causes": ["Degradation", "Additives", "Temperature"]}
+          ]
+        },
+        "laminating": {
+          "name": "Laminating",
+          "parameters": ["Bond Strength", "Adhesion", "Registration", "Wrinkles", "Air Bubbles"],
+          "defects": [
+            {"name": "Delamination", "frequency": "high", "description": "Layers separating after lamination", "magnitude": "Partial or full separation", "causes": ["Poor adhesion", "Wrong adhesive", "Contamination"]},
+            {"name": "Wrinkles", "frequency": "high", "description": "Creases in laminated material", "magnitude": "Surface folds", "causes": ["Tension issues", "Alignment", "Speed mismatch"]},
+            {"name": "Air Bubbles", "frequency": "high", "description": "Trapped air between layers", "magnitude": "0.5-5mm diameter", "causes": ["Outgassing", "Application speed", "Pressure"]},
+            {"name": "Adhesive Migration", "frequency": "medium", "description": "Adhesive spreading beyond bond area", "magnitude": "Edge bleeding", "causes": ["Low viscosity", "Excessive coating", "Pressure"]},
+            {"name": "Registration Error", "frequency": "medium", "description": "Misaligned layers", "magnitude": "0.5-2mm offset", "causes": ["Web guiding", "Tension", "Speed"]},
+            {"name": "Tunneling", "frequency": "medium", "description": "Localized separation creating tunnels", "magnitude": "Linear voids", "causes": ["Shrinkage", "Tension", "Temperature"]},
+            {"name": "Curl", "frequency": "medium", "description": "Curled laminate after process", "magnitude": "1-10mm curl", "causes": ["Tension imbalance", "Differential shrinkage", "Moisture"]},
+            {"name": "Streaks", "frequency": "low", "description": "Adhesive coating streaks", "magnitude": "Linear defects", "causes": ["Applicator roll", "Coating weight", "Speed"]},
+            {"name": "Pinholes", "frequency": "medium", "description": "Holes in adhesive layer", "magnitude": "Small voids", "causes": ["Foaming", "Contamination", "Coating issues"]},
+            {"name": "Hazing", "frequency": "low", "description": "Reduced clarity", "magnitude": "Optical density change", "causes": ["Adhesive", "Pressure", "Temperature"]}
+          ]
+        }
+      }
+    },
+    "rubber-tire": {
+      "name": "Rubber & Tire",
+      "icon": "🛞",
+      "processes": {
+        "extrusion": {
+          "name": "Rubber Extrusion",
+          "parameters": ["Dimensions", "Surface Quality", "Porosity", "Hardness", "Temperature"],
+          "defects": [
+            {"name": "Porosity", "frequency": "high", "description": "Air bubbles in extruded rubber", "magnitude": "0.1-2mm voids", "causes": ["Air entrapment", "Improper venting", "High speed"]},
+            {"name": "Surface Roughness", "frequency": "high", "description": "Uneven surface texture", "magnitude": "Ra value increase", "causes": ["Die design", "Temperature", "Speed"]},
+            {"name": "Dimensional Variation", "frequency": "high", "description": "Inconsistent cross-section", "magnitude": "±0.1-1mm", "causes": ["Die wear", "Pressure", "Temperature"]},
+            {"name": "Die Swell", "frequency": "medium", "description": "Expansion at die exit", "magnitude": "5-20%", "causes": ["Elastic recovery", "Die design", "Temperature"]},
+            {"name": "Flow Lines", "frequency": "medium", "description": "Visible flow patterns", "magnitude": "Surface lines", "causes": ["Flow behavior", "Die design", "Temperature"]},
+            {"name": "Scorch", "frequency": "medium", "description": "Premature curing", "magnitude": "Surface hardening", "causes": ["High temperature", "Long residence", "Friction"]},
+            {"name": "Contamination", "frequency": "medium", "description": "Foreign particles in rubber", "magnitude": "Embedded particles", "causes": ["Dirty material", "Wear", "Environment"]},
+            {"name": "Edge Tearing", "frequency": "low", "description": "Ragged edges on profile", "magnitude": "Edge defects", "causes": ["Die design", "Speed", "Material"]},
+            {"name": "Cold Flow", "frequency": "low", "description": "Deformation after extrusion", "magnitude": "Profile distortion", "causes": ["Low viscosity", "Gravity", "Soft material"]},
+            {"name": "Melt Fracture", "frequency": "low", "description": "Irregular surface distortion", "magnitude": "Surface roughness", "causes": ["High shear", "Die design", "Speed"]}
+          ]
+        }
+      }
+    }
+  }
+}

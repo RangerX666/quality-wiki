@@ -1,0 +1,67 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg width="600" height="400" xmlns="http://www.w3.org/2000/svg">
+  <!-- Background -->
+  <rect width="600" height="400" fill="#f5f5f5"/>
+  
+  <!-- Title -->
+  <text x="300" y="30" text-anchor="middle" font-size="18" font-weight="bold" fill="#333">Tire Building: Open Splice</text>
+  
+  <!-- Tire Cross Section with Splice Area -->
+  <path d="M 50 150 
+           Q 50 100 200 100 
+           L 400 100
+           Q 550 100 550 150
+           L 550 280
+           Q 550 330 400 330
+           L 200 330
+           Q 50 330 50 280
+           Z" 
+        fill="#2c2c2c" stroke="#000" stroke-width="2"/>
+  
+  <!-- Internal layers -->
+  <path d="M 70 180 Q 300 160 530 180" fill="none" stroke="#444" stroke-width="1"/>
+  <path d="M 70 250 Q 300 230 530 250" fill="none" stroke="#444" stroke-width="1"/>
+  
+  <!-- Splice Area (Gap) -->
+  <rect x="280" y="140" width="40" height="150" fill="#ff6b6b" opacity="0.8" stroke="#ff0000" stroke-width="2"/>
+  
+  <!-- Gap indication -->
+  <line x1="300" y1="140" x2="300" y2="100" stroke="#ff0000" stroke-width="1"/>
+  <line x1="280" y1="100" x2="320" y2="100" stroke="#ff0000" stroke-width="1"/>
+  <line x1="280" y1="95" x2="280" y2="105" stroke="#ff0000" stroke-width="1"/>
+  <line x1="320" y1="95" x2="320" y2="105" stroke="#ff0000" stroke-width="1"/>
+  
+  <text x="300" y="80" text-anchor="middle" font-size="12" fill="#ff0000">Open Splice Gap</text>
+  
+  <!-- Detail callout -->
+  <rect x="380" y="320" width="200" height="70" fill="white" stroke="#333" rx="5"/>
+  <text x="480" y="345" text-anchor="middle" font-size="12" font-weight="bold" fill="#333">Splice Detail</text>
+  
+  <!-- End of component 1 -->
+  <rect x="400" y="360" width="30" height="20" fill="#2c2c2c"/>
+  
+  <!-- Gap -->
+  <rect x="430" y="360" width="10" height="20" fill="#ff6b6b"/>
+  
+  <!-- End of component 2 -->
+  <rect x="440" y="360" width="30" height="20" fill="#2c2c2c"/>
+  
+  <text x="435" y="355" font-size="9" fill="#333">Gap</text>
+  
+  <!-- Labels on main image -->
+  <text x="150" y="200" text-anchor="middle" font-size="11" fill="#c0c0c0">Component End 1</text>
+  
+  <text x="450" y="200" text-anchor="middle" font-size="11" fill="#c0c0c0">Component End 2</text>
+  
+  <!-- Arrow showing gap -->
+  <line x1="260" y1="215" x2="280" y2="215" stroke="#ff6b6b" stroke-width="2"/>
+  <polygon points="280,215 275,210 275,220" fill="#ff6b6b"/>
+  
+  <text x="220" y="210" text-anchor="end" font-size="10" fill="#ff6b6b">Improper</text>
+  
+  <text x="220" y="223" text-anchor="end" font-size="10" fill="#ff6b6b">Overlap</text>
+  
+  <!-- Severity indicator -->
+  <rect x="50" y="350" width="150" height="40" fill="#fff3cd" stroke="#ffc107" rx="5"/>
+  <text x="125" y="375" text-anchor="middle" font-size="12" fill="#856404">⚠ Critical Defect</text>
+</svg>

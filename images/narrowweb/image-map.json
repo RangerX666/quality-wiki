@@ -1,0 +1,305 @@
+{
+  "description": "Narrow Web and Label Printing Defect Image Collection for Quality Wiki",
+  "created": "2026-03-11",
+  "total_images": 18,
+  "categories": {
+    "printing": [
+      "color_variation",
+      "registration_error",
+      "dot_gain",
+      "halo",
+      "pinholing",
+      "smearing",
+      "dirty_print",
+      "streaks"
+    ],
+    "die_cutting": [
+      "cutting",
+      "crushing",
+      "registration_error",
+      "label_lifting",
+      "matrix_breakage"
+    ]
+  },
+  "images": [
+    {
+      "filename": "printing_colorvariation_1.png",
+      "process": "printing",
+      "defect": "color_variation",
+      "number": 1,
+      "description": "Color variation defect showing inconsistent color density across print areas",
+      "source": "synthetic",
+      "license": "CC0",
+      "tags": ["color", "variation", "inconsistency", "density"]
+    },
+    {
+      "filename": "printing_registrationerror_1.png",
+      "process": "printing",
+      "defect": "registration_error",
+      "number": 1,
+      "description": "Registration error showing misaligned color plates (CMYK shift)",
+      "source": "synthetic",
+      "license": "CC0",
+      "tags": ["registration", "misalignment", "color_shift", "misregister"]
+    },
+    {
+      "filename": "printing_dotgain_1.png",
+      "process": "printing",
+      "defect": "dot_gain",
+      "number": 1,
+      "description": "Dot gain defect showing halftone dots spreading beyond intended size",
+      "source": "synthetic",
+      "license": "CC0",
+      "tags": ["dot_gain", "halftone", "spread", "tone_value_increase"]
+    },
+    {
+      "filename": "printing_halo_1.png",
+      "process": "printing",
+      "defect": "halo",
+      "number": 1,
+      "description": "Halo effect showing ink extending beyond print area edges",
+      "source": "synthetic",
+      "license": "CC0",
+      "tags": ["halo", "edge_effect", "pressure", "ink_spread"]
+    },
+    {
+      "filename": "printing_pinholing_1.png",
+      "process": "printing",
+      "defect": "pinholing",
+      "number": 1,
+      "description": "Pinholing defect showing tiny unprinted spots in solid areas",
+      "source": "synthetic",
+      "license": "CC0",
+      "tags": ["pinholing", "voids", "unprinted", "holes"]
+    },
+    {
+      "filename": "printing_smearing_1.png",
+      "process": "printing",
+      "defect": "smearing",
+      "number": 1,
+      "description": "Smearing defect showing ink streaking in web direction",
+      "source": "synthetic",
+      "license": "CC0",
+      "tags": ["smearing", "streaking", "slur", "motion"]
+    },
+    {
+      "filename": "printing_dirtyprint_1.png",
+      "process": "printing",
+      "defect": "dirty_print",
+      "number": 1,
+      "description": "Dirty print showing contamination specks in ink",
+      "source": "synthetic",
+      "license": "CC0",
+      "tags": ["dirty_print", "contamination", "specks", "particles"]
+    },
+    {
+      "filename": "printing_streaks_1.png",
+      "process": "printing",
+      "defect": "streaks",
+      "number": 1,
+      "description": "Streaks defect showing parallel lines in print direction",
+      "source": "synthetic",
+      "license": "CC0",
+      "tags": ["streaks", "lines", "bands", "doctor_blade"]
+    },
+    {
+      "filename": "diecutting_cutting_1.png",
+      "process": "die_cutting",
+      "defect": "cutting",
+      "number": 1,
+      "description": "Die cutting defect showing uneven and incomplete cut edges",
+      "source": "synthetic",
+      "license": "CC0",
+      "tags": ["cutting", "die", "uneven", "incomplete"]
+    },
+    {
+      "filename": "diecutting_crushing_1.png",
+      "process": "die_cutting",
+      "defect": "crushing",
+      "number": 1,
+      "description": "Crushing defect showing compressed and damaged label edges",
+      "source": "synthetic",
+      "license": "CC0",
+      "tags": ["crushing", "pressure", "damage", "compression"]
+    },
+    {
+      "filename": "diecutting_registrationerror_1.png",
+      "process": "die_cutting",
+      "defect": "registration_error",
+      "number": 1,
+      "description": "Die cutting registration error showing misaligned cut to print",
+      "source": "synthetic",
+      "license": "CC0",
+      "tags": ["registration", "misalignment", "die", "cut"]
+    },
+    {
+      "filename": "diecutting_labellifting_1.png",
+      "process": "die_cutting",
+      "defect": "label_lifting",
+      "number": 1,
+      "description": "Label lifting defect showing labels detaching with waste matrix",
+      "source": "synthetic",
+      "license": "CC0",
+      "tags": ["label_lifting", "flying_labels", "matrix", "stripping"]
+    },
+    {
+      "filename": "diecutting_matrixbreakage_1.png",
+      "process": "die_cutting",
+      "defect": "matrix_breakage",
+      "number": 1,
+      "description": "Matrix breakage showing torn waste matrix during stripping",
+      "source": "synthetic",
+      "license": "CC0",
+      "tags": ["matrix_breakage", "waste", "tearing", "stripping"]
+    },
+    {
+      "filename": "flexo_diagram_1.png",
+      "process": "reference",
+      "defect": "diagram",
+      "number": 1,
+      "description": "Flexographic printing press diagram showing key components",
+      "source": "Wikimedia Commons",
+      "license": "CC BY-SA 4.0",
+      "url": "https://commons.wikimedia.org/wiki/File:Flexographic_printing_diagram.svg",
+      "tags": ["flexography", "diagram", "press", "reference"]
+    },
+    {
+      "filename": "flexo_press_1.jpg",
+      "process": "reference",
+      "defect": "equipment",
+      "number": 1,
+      "description": "Flexographic printing press equipment photo",
+      "source": "Wikimedia Commons",
+      "license": "CC BY-SA 3.0",
+      "url": "https://commons.wikimedia.org/wiki/File:Flexopresse.jpg",
+      "tags": ["flexography", "press", "equipment", "reference"]
+    },
+    {
+      "filename": "printing_press_1.jpg",
+      "process": "reference",
+      "defect": "equipment",
+      "number": 2,
+      "description": "Offset printing press for reference comparison",
+      "source": "Wikimedia Commons",
+      "license": "CC BY-SA 3.0",
+      "url": "https://commons.wikimedia.org/wiki/File:Chief_15_offset_press_in_the_free_print_shop.jpg",
+      "tags": ["printing", "press", "offset", "equipment"]
+    },
+    {
+      "filename": "color_variation_1.jpg",
+      "process": "reference",
+      "defect": "color_bars",
+      "number": 1,
+      "description": "Color bars test pattern for calibration reference",
+      "source": "Wikimedia Commons",
+      "license": "CC BY-SA 3.0",
+      "url": "https://commons.wikimedia.org/wiki/File:Color_bars_test_pattern.jpg",
+      "tags": ["color", "bars", "calibration", "reference"]
+    },
+    {
+      "filename": "registration_error_1.jpg",
+      "process": "reference",
+      "defect": "registration",
+      "number": 1,
+      "description": "Registration error reference image showing misregistration",
+      "source": "Wikimedia Commons",
+      "license": "CC BY-SA 3.0",
+      "url": "https://commons.wikimedia.org/wiki/File:Misregistration_example.svg",
+      "tags": ["registration", "misalignment", "reference"]
+    }
+  ],
+  "sources": {
+    "synthetic": {
+      "description": "Synthetic images created using ImageMagick for educational purposes",
+      "license": "CC0 1.0 Universal"
+    },
+    "Wikimedia Commons": {
+      "description": "Images from Wikimedia Commons repository",
+      "base_url": "https://commons.wikimedia.org"
+    }
+  },
+  "defect_descriptions": {
+    "printing": {
+      "color_variation": {
+        "name": "Color Variation",
+        "description": "Inconsistent color density across the print job, resulting in visible bands or patches of different shades.",
+        "causes": ["Inconsistent ink viscosity", "Anilox wear", "Pressure variations", "Ink contamination"],
+        "prevention": ["Maintain consistent ink conditions", "Regular anilox maintenance", "Pressure monitoring"]
+      },
+      "registration_error": {
+        "name": "Registration Error",
+        "description": "Misalignment between color stations causing color shift, ghosting, or blurred edges.",
+        "causes": ["Mechanical vibration", "Tension issues", "Plate mounting errors", "Web growth"],
+        "prevention": ["Regular press maintenance", "Proper tension control", "Accurate plate mounting"]
+      },
+      "dot_gain": {
+        "name": "Dot Gain",
+        "description": "Halftone dots print larger than intended, causing darker tones and loss of detail.",
+        "causes": ["Excessive pressure", "High anilox volume", "Plate swelling", "Ink viscosity issues"],
+        "prevention": ["Optimal pressure settings", "Correct anilox selection", "Plate maintenance"]
+      },
+      "halo": {
+        "name": "Halo Effect",
+        "description": "Ink extends beyond the intended print area, creating a glow or outline around elements.",
+        "causes": ["Excessive pressure", "Too much ink transfer", "Speed mismatch", "Ink viscosity"],
+        "prevention": ["Kiss impression", "Proper ink volume", "Synchronized speeds"]
+      },
+      "pinholing": {
+        "name": "Pinholing",
+        "description": "Tiny unprinted spots in solid areas, resembling pinpricks.",
+        "causes": ["Dirty anilox", "High ink viscosity", "Fast drying", "Contamination"],
+        "prevention": ["Clean anilox regularly", "Control ink viscosity", "Proper drying setup"]
+      },
+      "smearing": {
+        "name": "Smearing",
+        "description": "Ink streaks or smears in the direction of web travel.",
+        "causes": ["Excessive pressure", "Ink not dried", "Contamination", "Speed issues"],
+        "prevention": ["Proper drying", "Pressure control", "Clean environment"]
+      },
+      "dirty_print": {
+        "name": "Dirty Print",
+        "description": "Specks, spots, or contamination visible in the printed image.",
+        "causes": ["Static attraction", "Airborne particles", "Dirty equipment", "Ink contamination"],
+        "prevention": ["Anti-static devices", "Clean room practices", "Regular cleaning"]
+      },
+      "streaks": {
+        "name": "Streaks",
+        "description": "Parallel lines in the print direction, often from doctor blade issues.",
+        "causes": ["Worn doctor blade", "Incorrect blade angle", "Contamination", "Chatter"],
+        "prevention": ["Blade maintenance", "Proper blade setup", "Clean ink system"]
+      }
+    },
+    "die_cutting": {
+      "cutting": {
+        "name": "Cutting Defect",
+        "description": "Incomplete or uneven cuts through the label material.",
+        "causes": ["Worn die", "Insufficient pressure", "Improper die setup", "Material issues"],
+        "prevention": ["Die maintenance", "Pressure adjustment", "Proper setup"]
+      },
+      "crushing": {
+        "name": "Crushing",
+        "description": "Excessive pressure compressing and damaging label edges or substrate.",
+        "causes": ["Excessive pressure", "Hard die", "Incorrect anvil", "Speed issues"],
+        "prevention": ["Pressure optimization", "Proper tooling", "Speed control"]
+      },
+      "registration_error": {
+        "name": "Die Cut Registration Error",
+        "description": "Misalignment between printed image and die cut shape.",
+        "causes": ["Web wander", "Tension issues", " Mechanical drift", "Setup errors"],
+        "prevention": ["Web guiding", "Tension control", "Regular calibration"]
+      },
+      "label_lifting": {
+        "name": "Label Lifting",
+        "description": "Labels detaching from liner and lifting with waste matrix during stripping.",
+        "causes": ["Insufficient cut", "Adhesive issues", "Stripping angle", "Tension"],
+        "prevention": ["Proper cutting", "Adhesive selection", "Stripping optimization"]
+      },
+      "matrix_breakage": {
+        "name": "Matrix Breakage",
+        "description": "Waste matrix tearing during stripping, causing production stops.",
+        "causes": ["High tension", "Weak matrix", "Sharp corners", "Adhesion buildup"],
+        "prevention": ["Tension control", "Layout design", "Proper stripping angle"]
+      }
+    }
+  }
+}

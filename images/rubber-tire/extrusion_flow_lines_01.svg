@@ -1,0 +1,57 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg width="600" height="400" xmlns="http://www.w3.org/2000/svg">
+  <!-- Background -->
+  <rect width="600" height="400" fill="#f5f5f5"/>
+  
+  <!-- Title -->
+  <text x="300" y="30" text-anchor="middle" font-size="18" font-weight="bold" fill="#333">Rubber Extrusion: Flow Lines</text>
+  
+  <!-- Extrusion Die -->
+  <path d="M 50 150 L 120 150 L 120 250 L 50 250 Z" fill="#666" stroke="#333"/>
+  <text x="85" y="205" text-anchor="middle" font-size="10" fill="white">Die</text>
+  
+  <!-- Extruded Rubber -->
+  <rect x="120" y="170" width="350" height="60" fill="#2c2c2c"/>
+  
+  <!-- Flow Lines (Defect) -->
+  <path d="M 120 175 Q 180 190 200 175 Q 240 160 280 180 Q 320 200 360 175 Q 400 150 470 180" 
+        fill="none" stroke="#ff6b6b" stroke-width="2" opacity="0.8"/>
+  
+  <path d="M 120 225 Q 180 210 200 225 Q 240 240 280 220 Q 320 200 360 225 Q 400 250 470 220" 
+        fill="none" stroke="#ff6b6b" stroke-width="2" opacity="0.8"/>
+  
+  <path d="M 150 180 Q 220 195 250 180 Q 300 165 350 190 Q 400 215 470 190" 
+        fill="none" stroke="#ff6b6b" stroke-width="2" opacity="0.8"/>
+  
+  <!-- Labels -->
+  <text x="300" y="280" text-anchor="middle" font-size="11" fill="#ff6b6b">Visible flow lines/weld lines</text>
+  
+  <!-- Detail inset -->
+  <rect x="350" y="300" width="220" height="90" fill="white" stroke="#333" rx="5"/>
+  
+  <text x="460" y="325" text-anchor="middle" font-size="12" font-weight="bold" fill="#333">Flow Line Detail</text>
+  
+  <!-- Material flow showing weld line -->
+  <rect x="370" y="345" width="180" height="35" fill="#2c2c2c"/>
+  
+  <path d="M 380 355 L 420 365 L 460 355" fill="none" stroke="#ff6b6b" stroke-width="2"/>
+  
+  <text x="460" y="350" font-size="9" fill="#ff6b6b">Flow</text>
+  
+  <text x="460" y="360" font-size="9" fill="#ff6b6b">seam</text>
+  
+  <!-- Arrow showing extrusion direction -->
+  <line x1="150" y1="130" x2="300" y2="130" stroke="#333" stroke-width="2"/>
+  <polygon points="300,130 290,125 290,135" fill="#333"/>
+  
+  <text x="225" y="125" text-anchor="middle" font-size="11" fill="#333">Extrusion Direction</text>
+  
+  <!-- Cause explanation -->
+  <rect x="50" y="300" width="280" height="90" fill="#fff3cd" stroke="#ffc107" rx="5"/>
+  
+  <text x="190" y="325" text-anchor="middle" font-size="12" font-weight="bold" fill="#856404">Common Causes</text>
+  
+  <text x="60" y="345" font-size="10" fill="#856404">• Inadequate material flow</text>
+  <text x="60" y="360" font-size="10" fill="#856404">• Cold material</text>
+  <text x="60" y="375" font-size="10" fill="#856404">• Improper die design</text>
+</svg>

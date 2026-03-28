@@ -1,0 +1,274 @@
+{
+  "project": "Quality Wiki - Rubber & Tire Defect Images",
+  "created": "2026-03-11",
+  "version": "1.0",
+  "images": [
+    {
+      "filename": "extrusion_porosity_01.svg",
+      "process": "Rubber Extrusion",
+      "defect": "Porosity",
+      "description": "Gas pockets and voids within extruded rubber profile caused by trapped air, moisture, or decomposition gases during extrusion.",
+      "causes": [
+        "Inadequate venting in extruder barrel",
+        "Excessive moisture in compound",
+        "Overheating causing decomposition",
+        "Poor stock temperature control"
+      ],
+      "severity": "High",
+      "source": "SVG Illustration",
+      "license": "CC0 - Public Domain"
+    },
+    {
+      "filename": "extrusion_die_swell_01.svg",
+      "process": "Rubber Extrusion",
+      "defect": "Die Swell",
+      "description": "Expansion of extruded rubber after exiting the die, causing dimensional variation from intended profile.",
+      "causes": [
+        "Elastic memory of rubber compound",
+        "Inadequate die design",
+        "High shear rates",
+        "Improper compound viscosity"
+      ],
+      "severity": "Medium",
+      "source": "SVG Illustration",
+      "license": "CC0 - Public Domain"
+    },
+    {
+      "filename": "extrusion_surface_roughness_01.svg",
+      "process": "Rubber Extrusion",
+      "defect": "Surface Roughness",
+      "description": "Irregular surface texture with peaks and valleys exceeding specified Ra (roughness average) values.",
+      "causes": [
+        "Die surface imperfections",
+        "Low extrusion temperature",
+        "High extrusion speed",
+        "Poor compound flow properties"
+      ],
+      "severity": "Medium",
+      "source": "SVG Illustration",
+      "license": "CC0 - Public Domain"
+    },
+    {
+      "filename": "extrusion_flow_lines_01.svg",
+      "process": "Rubber Extrusion",
+      "defect": "Flow Lines",
+      "description": "Visible weld lines or flow marks where material flow streams converge in the extrusion process.",
+      "causes": [
+        "Inadequate material flow",
+        "Cold material entering die",
+        "Improper die design",
+        "Insufficient back pressure"
+      ],
+      "severity": "Low-Medium",
+      "source": "SVG Illustration",
+      "license": "CC0 - Public Domain"
+    },
+    {
+      "filename": "textile_calender_machine_01.jpg",
+      "process": "Textile Cord Calender",
+      "defect": "General Calender Process",
+      "description": "Calender machine for rubber sheet processing showing roller arrangement and material path.",
+      "causes": [],
+      "severity": "Reference",
+      "source": "Wikimedia Commons",
+      "license": "CC BY-SA"
+    },
+    {
+      "filename": "textile_cord_breakage_01.svg",
+      "process": "Textile Cord Calender",
+      "defect": "Cord Breakage",
+      "description": "Broken or severed textile cords within rubber matrix creating structural weakness.",
+      "causes": [
+        "Excessive tension during processing",
+        "Damaged cords from supplier",
+        "Calender nip pressure too high",
+        "Cord fatigue or aging"
+      ],
+      "severity": "High",
+      "source": "SVG Illustration",
+      "license": "CC0 - Public Domain"
+    },
+    {
+      "filename": "steel_cord_rust_01.svg",
+      "process": "Steel Cord Calender",
+      "defect": "Cord Rust",
+      "description": "Corrosion on steel cords appearing as orange-brown discoloration indicating adhesion failure risk.",
+      "causes": [
+        "Exposure to moisture",
+        "Inadequate storage conditions",
+        "Brass coating degradation",
+        "Extended storage time"
+      ],
+      "severity": "High",
+      "source": "SVG Illustration",
+      "license": "CC0 - Public Domain"
+    },
+    {
+      "filename": "calender_cord_misalignment_01.svg",
+      "process": "Textile/Steel Cord Calender",
+      "defect": "Cord Misalignment",
+      "description": "Cords not parallel to tire centerline with wavy or crossed patterns causing strength reduction.",
+      "causes": [
+        "Improper calender alignment",
+        "Uneven tension distribution",
+        "Speed mismatch between rolls",
+        "Guide roller misalignment"
+      ],
+      "severity": "High",
+      "source": "SVG Illustration",
+      "license": "CC0 - Public Domain"
+    },
+    {
+      "filename": "slitting_burred_edges_01.svg",
+      "process": "Slitting",
+      "defect": "Burred Edges",
+      "description": "Rough, irregular edges with material protrusions along slit edges of rubber sheets.",
+      "causes": [
+        "Dull cutting blades",
+        "Improper blade angle",
+        "Excessive cutting speed",
+        "Incorrect blade clearance"
+      ],
+      "severity": "Medium",
+      "source": "SVG Illustration",
+      "license": "CC0 - Public Domain"
+    },
+    {
+      "filename": "slitting_width_deviation_01.svg",
+      "process": "Slitting",
+      "defect": "Width Deviation",
+      "description": "Variations in slit width exceeding tolerance limits across the length of material.",
+      "causes": [
+        "Worn slitting knives",
+        "Uneven material tension",
+        "Guide alignment issues",
+        "Material stretch variation"
+      ],
+      "severity": "Medium",
+      "source": "SVG Illustration",
+      "license": "CC0 - Public Domain"
+    },
+    {
+      "filename": "bead_apex_adhesion_failure_01.svg",
+      "process": "Bead Apex",
+      "defect": "Adhesion Failure",
+      "description": "Separation between bead and apex components creating gaps and weak bonding.",
+      "causes": [
+        "Insufficient tack between layers",
+        "Contaminated surfaces",
+        "Inadequate pressure during assembly",
+        "Expired or degraded cement"
+      ],
+      "severity": "High",
+      "source": "SVG Illustration",
+      "license": "CC0 - Public Domain"
+    },
+    {
+      "filename": "bead_apex_profile_variation_01.svg",
+      "process": "Bead Apex",
+      "defect": "Profile Variation",
+      "description": "Dimensional deviation from specified bead apex geometry and cross-section.",
+      "causes": [
+        "Die wear",
+        "Temperature variation",
+        "Inconsistent extrusion rate",
+        "Material shrinkage differences"
+      ],
+      "severity": "Medium",
+      "source": "SVG Illustration",
+      "license": "CC0 - Public Domain"
+    },
+    {
+      "filename": "tire_building_bubbles_01.svg",
+      "process": "Tire Building",
+      "defect": "Bubbles/Voids",
+      "description": "Air pockets trapped between tire layers during assembly process.",
+      "causes": [
+        "Incomplete stitching/rolling",
+        "Moisture on components",
+        "Excessive cement solvent",
+        "Inadequate pressure application"
+      ],
+      "severity": "High",
+      "source": "SVG Illustration",
+      "license": "CC0 - Public Domain"
+    },
+    {
+      "filename": "tire_building_open_splice_01.svg",
+      "process": "Tire Building",
+      "defect": "Open Splice",
+      "description": "Gap or separation at component splice joint due to improper overlap.",
+      "causes": [
+        "Insufficient splice overlap",
+        "Misaligned splice ends",
+        "Poor splicing technique",
+        "Component shifting during building"
+      ],
+      "severity": "Critical",
+      "source": "SVG Illustration",
+      "license": "CC0 - Public Domain"
+    },
+    {
+      "filename": "tire_building_conicity_01.svg",
+      "process": "Tire Building",
+      "defect": "Conicity",
+      "description": "Tire cross-section deviates from cylindrical shape, causing width variation around circumference.",
+      "causes": [
+        "Component placement error",
+        "Uneven bead seating",
+        "Tread centering issue",
+        "Carcass irregularity"
+      ],
+      "severity": "High",
+      "source": "SVG Illustration",
+      "license": "CC0 - Public Domain"
+    },
+    {
+      "filename": "tire_building_sidewall_indentation_01.svg",
+      "process": "Tire Building",
+      "defect": "Sidewall Indentation",
+      "description": "Depressed areas in tire sidewall from improper component placement or folding.",
+      "causes": [
+        "Component folding during placement",
+        "Excessive splice bulk",
+        "Improper component cut angle",
+        "Building drum contamination"
+      ],
+      "severity": "Medium",
+      "source": "SVG Illustration",
+      "license": "CC0 - Public Domain"
+    }
+  ],
+  "processes_covered": [
+    {
+      "name": "Rubber Extrusion",
+      "defects": ["Porosity", "Die Swell", "Surface Roughness", "Flow Lines"]
+    },
+    {
+      "name": "Textile Cord Calender",
+      "defects": ["Cord Misalignment", "Cord Breakage", "Poor Adhesion", "Uneven Spacing"]
+    },
+    {
+      "name": "Steel Cord Calender",
+      "defects": ["Cord Twist", "Cord Rust", "Poor Rubber Penetration", "Cord Spacing Variation"]
+    },
+    {
+      "name": "Slitting",
+      "defects": ["Burred Edges", "Width Deviation", "Edge Wave", "Layer Disturbance"]
+    },
+    {
+      "name": "Bead Apex",
+      "defects": ["Profile Variation", "Porosity", "Adhesion Failure", "Position Error"]
+    },
+    {
+      "name": "Tire Building",
+      "defects": ["Open Splice", "Conicity", "Bubbles/Voids", "Sidewall Indentation"]
+    }
+  ],
+  "metadata": {
+    "total_images": 16,
+    "format": "SVG",
+    "source_types": ["SVG Illustrations", "Wikimedia Commons"],
+    "licenses": ["CC0", "CC BY-SA"]
+  }
+}

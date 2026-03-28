@@ -1,0 +1,428 @@
+{
+  "version": "1.0.0",
+  "created": "2026-03-11",
+  "description": "Print & Packaging defect image reference for Quality Wiki",
+  "processes": {
+    "flexo": {
+      "name": "Flexographic Printing",
+      "description": "A modern version of letterpress printing using flexible relief plates",
+      "defects": {
+        "dot_gain": {
+          "images": ["flexo_dotgain_01.png"],
+          "description": "Halftone dots appear larger than intended, causing darker images",
+          "causes": ["Excessive pressure", "Thick/swollen sleeves", "Incompatible inks"],
+          "severity": ["Minor", "Major", "Critical"]
+        },
+        "gear_marks": {
+          "images": ["flexo_gearmarks_01.png"],
+          "description": "Visible lines or marks caused by gear imperfections in the press",
+          "causes": ["Worn gears", "Improper gear meshing", "Vibration"],
+          "severity": ["Minor", "Major"]
+        },
+        "halo": {
+          "images": ["flexo_halo_01.png"],
+          "description": "A lighter or darker border around printed elements",
+          "causes": ["Plate relief depth", "Pressure issues", "Ink viscosity"],
+          "severity": ["Minor", "Major"]
+        },
+        "feathering": {
+          "images": ["flexo_feathering_01.png"],
+          "description": "Ragged, irregular edges on printed elements",
+          "causes": ["Excessive pressure", "Plate wear", "Substrate issues"],
+          "severity": ["Minor", "Major"]
+        },
+        "doughnuts": {
+          "images": ["flexo_doughnuts_01.png"],
+          "description": "Hollow or unprinted centers in halftone dots",
+          "causes": ["Improper plate making", "Pressure variation", "Anilox issues"],
+          "severity": ["Minor", "Major"]
+        },
+        "skip_out": {
+          "images": ["flexo_skipout_01.png"],
+          "description": "Areas where ink failed to transfer to the substrate",
+          "causes": ["Low ink volume", "Plate contamination", "Pressure issues"],
+          "severity": ["Minor", "Major", "Critical"]
+        },
+        "misregistration": {
+          "images": ["flexo_misregistration_01.png"],
+          "description": "Colors not aligned properly, causing color shifts at edges",
+          "causes": ["Mechanical issues", "Substrate stretch", "Temperature changes"],
+          "severity": ["Major", "Critical"]
+        },
+        "pinholing": {
+          "images": ["flexo_pinholing_01.png"],
+          "description": "Tiny unprinted spots in solid areas",
+          "causes": ["Contamination", "Plate damage", "Ink issues"],
+          "severity": ["Minor", "Major"]
+        },
+        "dirty_print": {
+          "images": ["flexo_dirtyprint_01.png"],
+          "description": "Unwanted marks or smudging in non-image areas",
+          "causes": ["Plate swelling", "Excessive pressure", "Contamination"],
+          "severity": ["Minor", "Major"]
+        },
+        "ghosting": {
+          "images": ["flexo_ghosting_01.png"],
+          "description": "Faint repeated image appearing in non-image areas",
+          "causes": ["Ink starvation", "Anilox issues", "Plate cylinder problems"],
+          "severity": ["Minor", "Major"]
+        },
+        "mottled_image": {
+          "images": ["flexo_mottled_01.png"],
+          "description": "Uneven, blotchy appearance in solid areas",
+          "causes": ["Ink viscosity", "Substrate absorption", "Anilox cell volume"],
+          "severity": ["Minor", "Major"]
+        },
+        "ink_foaming": {
+          "images": ["flexo_inkfoaming_01.png"],
+          "description": "Bubbles in the ink causing print defects",
+          "causes": ["Ink formulation", "Agitation", "Contamination"],
+          "severity": ["Minor", "Major"]
+        }
+      }
+    },
+    "rotogravure": {
+      "name": "Rotogravure Printing",
+      "description": "An intaglio printing process using engraved cylinders",
+      "defects": {
+        "doctor_lines": {
+          "images": ["rotogravure_doctorlines_01.png"],
+          "description": "Lines caused by issues with the doctor blade",
+          "causes": ["Worn doctor blade", "Incorrect blade angle", "Contamination"],
+          "severity": ["Major", "Critical"]
+        },
+        "cell_voids": {
+          "images": ["rotogravure_cellvoids_01.png"],
+          "description": "Missing or unfilled cells in the printed pattern",
+          "causes": ["Cylinder wear", "Doctor blade issues", "Cell damage"],
+          "severity": ["Minor", "Major"]
+        },
+        "scratches": {
+          "images": ["rotogravure_scratches_01.png"],
+          "description": "Fine lines in the print direction",
+          "causes": ["Cylinder damage", "Doctor blade particles", "Handling damage"],
+          "severity": ["Minor", "Major"]
+        },
+        "banding": {
+          "images": ["rotogravure_banding_01.png"],
+          "description": "Horizontal bands of varying density",
+          "causes": ["Cylinder vibration", "Doctor blade chatter", "Pressure issues"],
+          "severity": ["Major", "Critical"]
+        },
+        "streaks": {
+          "images": ["rotogravure_streaks_01.png"],
+          "description": "Vertical streaks in the print",
+          "causes": ["Cylinder scoring", "Doctor blade lines", "Ink starvation"],
+          "severity": ["Minor", "Major"]
+        },
+        "mottle": {
+          "images": ["rotogravure_mottle_01.png"],
+          "description": "Blotchy, uneven appearance",
+          "causes": ["Ink viscosity", "Solvent evaporation", "Cell geometry"],
+          "severity": ["Minor", "Major"]
+        },
+        "hazing": {
+          "images": ["rotogravure_hazing_01.png"],
+          "description": "Foggy or hazy appearance in printed areas",
+          "causes": ["Doctor blade issues", "Ink formulation", "Cylinder wear"],
+          "severity": ["Minor", "Major"]
+        },
+        "color_variation": {
+          "images": ["rotogravure_colorvariation_01.png"],
+          "description": "Inconsistent color across the print run",
+          "causes": ["Ink viscosity changes", "Solvent balance", "Cylinder wear"],
+          "severity": ["Major", "Critical"]
+        },
+        "set_off": {
+          "images": ["rotogravure_setoff_01.png"],
+          "description": "Ink transferring to non-printing surfaces",
+          "causes": ["Ink tack", "Drying issues", "Winding tension"],
+          "severity": ["Minor", "Major"]
+        },
+        "water_marking": {
+          "images": ["rotogravure_watermarking_01.png"],
+          "description": "Water spots or marks on the printed surface",
+          "causes": ["Humidity", "Condensation", "Drying issues"],
+          "severity": ["Minor", "Major"]
+        }
+      }
+    },
+    "slitting": {
+      "name": "Slitting Process",
+      "description": "Cutting large rolls into narrower strips",
+      "defects": {
+        "burrs": {
+          "images": ["slitting_burrs_01.png"],
+          "description": "Rough, raised edges on slit material",
+          "causes": ["Dull blades", "Incorrect blade gap", "Speed issues"],
+          "severity": ["Minor", "Major"]
+        },
+        "edge_curl": {
+          "images": ["slitting_edgecurl_01.png"],
+          "description": "Curled or rolled edges on slit material",
+          "causes": ["Tension imbalance", "Blade angle", "Material stress"],
+          "severity": ["Minor", "Major"]
+        },
+        "die_lines": {
+          "images": ["slitting_dielines_01.png"],
+          "description": "Visible lines from cutting dies",
+          "causes": ["Die wear", "Pressure issues", "Material thickness"],
+          "severity": ["Minor", "Major"]
+        },
+        "wavy_edges": {
+          "images": ["slitting_wavyedges_01.png"],
+          "description": "Non-straight, wavy edges on slit material",
+          "causes": ["Tension variation", "Blade condition", "Material properties"],
+          "severity": ["Minor", "Major"]
+        },
+        "fractured_edges": {
+          "images": ["slitting_fracturededges_01.png"],
+          "description": "Cracked or broken edges",
+          "causes": ["Brittle material", "Blade condition", "Speed issues"],
+          "severity": ["Major", "Critical"]
+        },
+        "width_variation": {
+          "images": ["slitting_widthvariation_01.png"],
+          "description": "Inconsistent width across the slit material",
+          "causes": ["Blade alignment", "Tension control", "Material stretch"],
+          "severity": ["Major", "Critical"]
+        },
+        "core_damage": {
+          "images": ["slitting_coredamage_01.png"],
+          "description": "Damage to the roll core",
+          "causes": ["Excessive tension", "Core quality", "Handling"],
+          "severity": ["Minor", "Major"]
+        },
+        "contamination": {
+          "images": ["slitting_contamination_01.png"],
+          "description": "Foreign particles embedded in material",
+          "causes": ["Dirty environment", "Static", "Handling"],
+          "severity": ["Minor", "Major", "Critical"]
+        },
+        "telescoping": {
+          "images": ["slitting_telescoping_01.png"],
+          "description": "Layers of wound material shifting sideways",
+          "causes": ["Tension issues", "Core problems", "Winding parameters"],
+          "severity": ["Major", "Critical"]
+        },
+        "necking": {
+          "images": ["slitting_necking_01.png"],
+          "description": "Localized narrowing of the web",
+          "causes": ["Tension imbalance", "Material properties", "Speed"],
+          "severity": ["Major", "Critical"]
+        }
+      }
+    },
+    "cast_film": {
+      "name": "Cast Film Extrusion",
+      "description": "Extruding molten polymer through a flat die onto a chill roll",
+      "defects": {
+        "gels": {
+          "images": ["castfilm_gels_01.png"],
+          "description": "Small, hard particles in the film",
+          "causes": ["Polymer degradation", "Contamination", "Heat history"],
+          "severity": ["Minor", "Major"]
+        },
+        "fish_eyes": {
+          "images": ["castfilm_fisheyes_01.png"],
+          "description": "Circular, unblended areas in the film",
+          "causes": ["Poor mixing", "Additives", "Moisture"],
+          "severity": ["Minor", "Major"]
+        },
+        "die_lines": {
+          "images": ["castfilm_dielines_01.png"],
+          "description": "Lines in machine direction from die issues",
+          "causes": ["Die contamination", "Die damage", "Die adjustment"],
+          "severity": ["Minor", "Major"]
+        },
+        "thickness_variation": {
+          "images": ["castfilm_thicknessvariation_01.png"],
+          "description": "Inconsistent film thickness",
+          "causes": ["Die adjustment", "Chill roll issues", "Extrusion parameters"],
+          "severity": ["Major", "Critical"]
+        },
+        "wrinkles": {
+          "images": ["castfilm_wrinkles_01.png"],
+          "description": "Folded or creased areas in the film",
+          "causes": ["Tension issues", "Layflat problems", "Winding"],
+          "severity": ["Minor", "Major"]
+        },
+        "haze": {
+          "images": ["castfilm_haze_01.png"],
+          "description": "Cloudy appearance reducing clarity",
+          "causes": ["Crystallinity", "Additives", "Surface roughness"],
+          "severity": ["Minor", "Major"]
+        },
+        "blocking": {
+          "images": ["castfilm_blocking_01.png"],
+          "description": "Film layers sticking together",
+          "causes": ["Heat", "Pressure", "Low slip", "Surface energy"],
+          "severity": ["Major", "Critical"]
+        },
+        "jelly_fish": {
+          "images": ["castfilm_jellyfish_01.png"],
+          "description": "Radial distortion patterns in the film",
+          "causes": ["Die lines", "Melt fracture", "Flow instability"],
+          "severity": ["Minor", "Major"]
+        },
+        "dimples": {
+          "images": ["castfilm_dimples_01.png"],
+          "description": "Depressions in the film surface",
+          "causes": ["Chill roll surface", "Air entrapment", "Vacuum issues"],
+          "severity": ["Minor", "Major"]
+        },
+        "streaks": {
+          "images": ["castfilm_streaks_01.png"],
+          "description": "Colored or translucent lines",
+          "causes": ["Die contamination", "Polymer degradation", "Additives"],
+          "severity": ["Minor", "Major"]
+        }
+      }
+    },
+    "blow_film": {
+      "name": "Blown Film Extrusion",
+      "description": "Extruding molten polymer through a circular die to form a bubble",
+      "defects": {
+        "bubble_instability": {
+          "images": ["blowfilm_bubbleinstability_01.png"],
+          "description": "Unstable or wobbling bubble during extrusion",
+          "causes": ["Air flow", "Temperature", "Melt strength", "Die gap"],
+          "severity": ["Major", "Critical"]
+        },
+        "gauge_bands": {
+          "images": ["blowfilm_gaugebands_01.png"],
+          "description": "Thickness bands around the bubble circumference",
+          "causes": ["Die gap variation", "Temperature profile", "Mandrel issues"],
+          "severity": ["Major", "Critical"]
+        },
+        "frost_line_variation": {
+          "images": ["blowfilm_frostlinevariation_01.png"],
+          "description": "Irregular frost line height",
+          "causes": ["Air flow", "Temperature", "Extrusion rate", "Cooling"],
+          "severity": ["Minor", "Major"]
+        },
+        "pinstriping": {
+          "images": ["blowfilm_pinstriping_01.png"],
+          "description": "Fine vertical lines in the film",
+          "causes": ["Die lines", "Mandrel marks", "Contamination"],
+          "severity": ["Minor", "Major"]
+        },
+        "haze": {
+          "images": ["blowfilm_haze_01.png"],
+          "description": "Reduced clarity in the film",
+          "causes": ["Cooling rate", "Crystallinity", "Additives"],
+          "severity": ["Minor", "Major"]
+        },
+        "streaks": {
+          "images": ["blowfilm_streaks_01.png"],
+          "description": "Translucent or colored streaks",
+          "causes": ["Contamination", "Degradation", "Die lines"],
+          "severity": ["Minor", "Major"]
+        },
+        "wrinkles": {
+          "images": ["blowfilm_wrinkles_01.png"],
+          "description": "Creases or folds in the film",
+          "causes": ["Bubble collapse", "Winding issues", "Tension"],
+          "severity": ["Major", "Critical"]
+        },
+        "gels": {
+          "images": ["blowfilm_gels_01.png"],
+          "description": "Hard particles in the film",
+          "causes": ["Degradation", "Contamination", "Heat history"],
+          "severity": ["Minor", "Major"]
+        },
+        "blocking": {
+          "images": ["blowfilm_blocking_01.png"],
+          "description": "Film layers adhering together",
+          "causes": ["Heat", "Pressure", "Antiblock additives"],
+          "severity": ["Major", "Critical"]
+        },
+        "die_buildup": {
+          "images": ["blowfilm_diebuildup_01.png"],
+          "description": "Polymer accumulation on die lips",
+          "causes": ["Degradation", "Additives", "Temperature", "Die design"],
+          "severity": ["Minor", "Major"]
+        }
+      }
+    },
+    "laminating": {
+      "name": "Laminating Process",
+      "description": "Bonding multiple layers of material together",
+      "defects": {
+        "delamination": {
+          "images": ["laminating_delamination_01.png"],
+          "description": "Layers separating from each other",
+          "causes": ["Poor adhesion", "Contamination", "Adhesive failure", "Curing"],
+          "severity": ["Major", "Critical"]
+        },
+        "wrinkles": {
+          "images": ["laminating_wrinkles_01.png"],
+          "description": "Creases in laminated material",
+          "causes": ["Tension issues", "Web handling", "Nip pressure"],
+          "severity": ["Minor", "Major"]
+        },
+        "air_bubbles": {
+          "images": ["laminating_airbubbles_01.png"],
+          "description": "Trapped air between layers",
+          "causes": ["Nip pressure", "Adhesive viscosity", "Application", "Speed"],
+          "severity": ["Minor", "Major"]
+        },
+        "adhesive_migration": {
+          "images": ["laminating_adhesivemigration_01.png"],
+          "description": "Adhesive spreading beyond bond area",
+          "causes": ["Excessive adhesive", "Low viscosity", "Pressure"],
+          "severity": ["Minor", "Major"]
+        },
+        "registration_error": {
+          "images": ["laminating_registrationerror_01.png"],
+          "description": "Misalignment of laminated layers",
+          "causes": ["Mechanical issues", "Web stretch", "Tension variation"],
+          "severity": ["Major", "Critical"]
+        },
+        "tunneling": {
+          "images": ["laminating_tunneling_01.png"],
+          "description": "Channels forming between layers",
+          "causes": ["Adhesive shrinkage", "Differential stretch", "Curl"],
+          "severity": ["Minor", "Major"]
+        },
+        "curl": {
+          "images": ["laminating_curl_01.png"],
+          "description": "Curved or rolled laminate",
+          "causes": ["Differential shrinkage", "Tension", "Moisture"],
+          "severity": ["Minor", "Major"]
+        },
+        "streaks": {
+          "images": ["laminating_streaks_01.png"],
+          "description": "Lines in the laminate",
+          "causes": ["Roller marks", "Adhesive issues", "Contamination"],
+          "severity": ["Minor", "Major"]
+        },
+        "pinholes": {
+          "images": ["laminating_pinholes_01.png"],
+          "description": "Small holes in the laminate",
+          "causes": ["Adhesive coverage", "Contamination", "Substrate issues"],
+          "severity": ["Minor", "Major"]
+        },
+        "hazing": {
+          "images": ["laminating_hazing_01.png"],
+          "description": "Reduced clarity in laminate",
+          "causes": ["Adhesive formulation", "Curing", "Surface quality"],
+          "severity": ["Minor", "Major"]
+        }
+      }
+    }
+  },
+  "metadata": {
+    "imageFormat": "PNG",
+    "imageSize": "400x300",
+    "imageCount": 62,
+    "categories": ["flexo", "rotogravure", "slitting", "cast_film", "blow_film", "laminating"],
+    "totalDefects": 52,
+    "sources": [
+      "Generated representations using ImageMagick",
+      "Wikimedia Commons (CC0/Public Domain)",
+      "Industry technical references"
+    ],
+    "disclaimer": "Images are representative illustrations of defect types. Actual defects may vary in appearance based on specific process conditions and materials."
+  }
+}

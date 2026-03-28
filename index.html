@@ -1,0 +1,629 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Quality Defects Wiki | wiki.kortekamp.net</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script src="data.js"></script>
+    <script src="battery-patch.js"></script>
+    <script src="battery-sources-patch.js"></script>
+    <script src="print-patch.js"></script>
+    <script src="rubber-patch.js"></script>
+    <script src="hydrogen-patch.js"></script>
+    <script src="nonwoven-patch.js"></script>
+    <script src="narrowweb-patch.js"></script>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css" crossorigin="anonymous">
+    <style>
+        :root {
+            --bg-dark: #0f172a;
+            --bg-card: #1e293b;
+            --text-primary: #e2e8f0;
+            --text-secondary: #94a3b8;
+            --accent: #3b82f6;
+            --accent-hover: #2563eb;
+            --high: #ef4444;
+            --medium: #f59e0b;
+            --low: #22c55e;
+        }
+        
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+        
+        body {
+            background: linear-gradient(135deg, #0f172a 0%, #1e293b 50%, #0f172a 100%);
+            color: var(--text-primary);
+            font-family: 'Segoe UI', system-ui, sans-serif;
+            min-height: 100vh;
+        }
+        
+        .glass-card {
+            background: rgba(30, 41, 59, 0.7);
+            backdrop-filter: blur(10px);
+            border: 1px solid rgba(255, 255, 255, 0.1);
+            border-radius: 16px;
+        }
+        
+        .nav-card {
+            transition: all 0.3s ease;
+            cursor: pointer;
+        }
+        
+        .nav-card:hover {
+            transform: translateY(-4px);
+            box-shadow: 0 20px 40px rgba(0, 0, 0, 0.3);
+            border-color: var(--accent);
+        }
+        
+        .frequency-badge.high { background: rgba(239, 68, 68, 0.2); color: #ef4444; }
+        .frequency-badge.medium { background: rgba(245, 158, 11, 0.2); color: #f59e0b; }
+        .frequency-badge.low { background: rgba(34, 197, 94, 0.2); color: #22c55e; }
+        
+        .search-box {
+            background: rgba(15, 23, 42, 0.8);
+            border: 1px solid rgba(59, 130, 246, 0.3);
+            transition: all 0.3s ease;
+        }
+        
+        .search-box:focus {
+            border-color: var(--accent);
+            box-shadow: 0 0 0 3px rgba(59, 130, 246, 0.3);
+        }
+        
+        .defect-card {
+            transition: all 0.3s ease;
+        }
+        
+        .defect-card:hover {
+            transform: translateX(4px);
+            border-left-color: var(--accent);
+        }
+        
+        .hidden { display: none !important; }
+        
+        .fade-in {
+            animation: fadeIn 0.3s ease-in;
+        }
+        
+        @keyframes fadeIn {
+            from { opacity: 0; transform: translateY(10px); }
+            to { opacity: 1; transform: translateY(0); }
+        }
+        
+        .breadcrumb {
+            color: var(--text-secondary);
+        }
+        
+        .breadcrumb a:hover {
+            color: var(--accent);
+        }
+        
+        /* Modal styles */
+        .modal {
+            position: fixed;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            background: rgba(0, 0, 0, 0.8);
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            z-index: 1000;
+        }
+        
+        .modal-content {
+            background: var(--bg-card);
+            border-radius: 16px;
+            padding: 24px;
+            max-width: 600px;
+            width: 90%;
+            max-height: 90vh;
+            overflow-y: auto;
+        }
+        
+        .form-input {
+            background: rgba(15, 23, 42, 0.8);
+            border: 1px solid rgba(255, 255, 255, 0.1);
+            color: var(--text-primary);
+            padding: 10px 16px;
+            border-radius: 8px;
+            width: 100%;
+        }
+        
+        .form-input:focus {
+            outline: none;
+            border-color: var(--accent);
+        }
+        
+        .btn-primary {
+            background: linear-gradient(135deg, var(--accent), var(--accent-hover));
+            color: white;
+            padding: 12px 24px;
+            border-radius: 8px;
+            border: none;
+            cursor: pointer;
+            font-weight: 600;
+            transition: all 0.3s ease;
+        }
+        
+        .btn-primary:hover {
+            transform: translateY(-2px);
+            box-shadow: 0 8px 20px rgba(59, 130, 246, 0.4);
+        }
+        
+        .btn-secondary {
+            background: rgba(255, 255, 255, 0.1);
+            color: var(--text-primary);
+            padding: 12px 24px;
+            border-radius: 8px;
+            border: 1px solid rgba(255, 255, 255, 0.2);
+            cursor: pointer;
+            font-weight: 600;
+            transition: all 0.3s ease;
+        }
+        
+        .btn-secondary:hover {
+            background: rgba(255, 255, 255, 0.2);
+        }
+    </style>
+</head>
+<body>
+    <!-- Header -->
+    <header class="glass-card mx-4 mt-4 p-6">
+        <div class="flex items-center justify-between">
+            <div class="flex items-center gap-3">
+                <i class="fas fa-book-medical text-3xl text-blue-500"></i>
+                <div>
+                    <h1 class="text-2xl font-bold">Quality Defects Wiki</h1>
+                    <p class="text-sm text-gray-400">Comprehensive knowledge base for manufacturing quality</p>
+                </div>
+            </div>
+            <div class="flex items-center gap-4">
+                <button id="addEntryBtn" class="btn-primary hidden">
+                    <i class="fas fa-plus mr-2"></i>Add Defect
+                </button>
+                <div class="text-right">
+                    <p class="text-xs text-gray-500">wiki.kortekamp.net</p>
+                </div>
+            </div>
+        </div>
+    </header>
+
+    <!-- Breadcrumb -->
+    <nav id="breadcrumb" class="mx-4 mt-4 text-sm">
+        <span class="breadcrumb"><a href="#" onclick="app.goHome()">Home</a></span>
+    </nav>
+
+    <!-- Main Content -->
+    <main class="p-4">
+        <!-- Search Bar (shown on defect view) -->
+        <div id="searchContainer" class="mb-6 hidden">
+            <div class="glass-card p-4">
+                <div class="flex gap-4">
+                    <div class="flex-1">
+                        <input type="text" id="searchInput" placeholder="Search defects..." class="search-box w-full px-4 py-3 rounded-lg">
+                    </div>
+                    <select id="filterFrequency" class="search-box px-4 py-3 rounded-lg" onchange="app.filterDefects()">
+                        <option value="all">All Frequencies</option>
+                        <option value="high">High Frequency</option>
+                        <option value="medium">Medium Frequency</option>
+                        <option value="low">Low Frequency</option>
+                    </select>
+                </div>
+            </div>
+        </div>
+
+        <!-- Industries View -->
+        <div id="industriesView" class="fade-in">
+            <h2 class="text-xl font-semibold mb-4 text-gray-300">Select Industry</h2>
+            <div id="industriesGrid" class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-4">
+                <!-- Industries will be populated here -->
+            </div>
+        </div>
+
+        <!-- Processes View -->
+        <div id="processesView" class="hidden fade-in">
+            <h2 id="processesTitle" class="text-xl font-semibold mb-4 text-gray-300">Select Process</h2>
+            <div id="processesGrid" class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-4">
+                <!-- Processes will be populated here -->
+            </div>
+            <button onclick="app.goHome()" class="btn-secondary mt-6">
+                <i class="fas fa-arrow-left mr-2"></i>Back to Industries
+            </button>
+        </div>
+
+        <!-- Defects View -->
+        <div id="defectsView" class="hidden fade-in">
+            <div id="processHeader" class="glass-card p-6 mb-6">
+                <h2 id="defectsTitle" class="text-2xl font-bold mb-2">Process Name</h2>
+                <div id="parametersContainer" class="flex flex-wrap gap-2 mt-3">
+                    <!-- Parameters will be populated here -->
+                </div>
+            </div>
+            
+            <div class="flex items-center justify-between mb-4">
+                <h3 class="text-lg font-semibold text-gray-300">
+                    Defects <span id="defectCount" class="text-sm text-gray-500"></span>
+                </h3>
+                <div class="text-sm text-gray-500">
+                    <span class="inline-flex items-center mr-3"><span class="w-3 h-3 rounded-full bg-red-500 mr-1"></span> High</span>
+                    <span class="inline-flex items-center mr-3"><span class="w-3 h-3 rounded-full bg-yellow-500 mr-1"></span> Medium</span>
+                    <span class="inline-flex items-center"><span class="w-3 h-3 rounded-full bg-green-500 mr-1"></span> Low</span>
+                </div>
+            </div>
+            
+            <div id="defectsList" class="space-y-4">
+                <!-- Defects will be populated here -->
+            </div>
+            
+            <button onclick="app.goBack()" class="btn-secondary mt-6">
+                <i class="fas fa-arrow-left mr-2"></i>Back to Processes
+            </button>
+        </div>
+    </main>
+
+    <!-- Add Defect Modal -->
+    <div id="addModal" class="modal hidden">
+        <div class="modal-content">
+            <h3 class="text-xl font-bold mb-4">Add New Defect</h3>
+            <form id="addDefectForm">
+                <div class="space-y-4">
+                    <div>
+                        <label class="block text-sm text-gray-400 mb-1">Defect Name *</label>
+                        <input type="text" name="name" required class="form-input">
+                    </div>
+                    <div>
+                        <label class="block text-sm text-gray-400 mb-1">Description *</label>
+                        <textarea name="description" rows="3" required class="form-input"></textarea>
+                    </div>
+                    <div class="grid grid-cols-2 gap-4">
+                        <div>
+                            <label class="block text-sm text-gray-400 mb-1">Frequency *</label>
+                            <select name="frequency" required class="form-input">
+                                <option value="high">High</option>
+                                <option value="medium">Medium</option>
+                                <option value="low">Low</option>
+                            </select>
+                        </div>
+                        <div>
+                            <label class="block text-sm text-gray-400 mb-1">Magnitude/Order</label>
+                            <input type="text" name="magnitude" placeholder="e.g., 0.1-2mm" class="form-input">
+                        </div>
+                    </div>
+                    <div>
+                        <label class="block text-sm text-gray-400 mb-1">Causes (comma-separated)</label>
+                        <input type="text" name="causes" placeholder="e.g., Temperature, Pressure, Speed" class="form-input">
+                    </div>
+                </div>
+                <div class="flex gap-3 mt-6">
+                    <button type="submit" class="btn-primary flex-1">Add Defect</button>
+                    <button type="button" onclick="app.closeModal()" class="btn-secondary">Cancel</button>
+                </div>
+            </form>
+        </div>
+    </div>
+
+    <script>
+        // Application State
+        const app = {
+            currentIndustry: null,
+            currentProcess: null,
+            customDefects: JSON.parse(localStorage.getItem('customDefects') || '{}'),
+            
+            init() {
+                this.renderIndustries();
+                this.setupEventListeners();
+            },
+            
+            setupEventListeners() {
+                document.getElementById('searchInput').addEventListener('input', () => this.filterDefects());
+                document.getElementById('addEntryBtn').addEventListener('click', () => this.openModal());
+                document.getElementById('addDefectForm').addEventListener('submit', (e) => this.submitDefect(e));
+            },
+            
+            renderIndustries() {
+                const grid = document.getElementById('industriesGrid');
+                grid.innerHTML = '';
+                
+                Object.entries(wikiData.industries).forEach(([key, industry]) => {
+                    const card = document.createElement('div');
+                    card.className = 'glass-card nav-card p-6';
+                    card.innerHTML = `
+                        <div class="flex items-start gap-4">
+                            <span class="text-4xl">${industry.icon}</span>
+                            <div class="flex-1">
+                                <h3 class="text-lg font-semibold mb-1">${industry.name}</h3>
+                                <p class="text-sm text-gray-400 mb-3">${industry.description}</p>
+                                <div class="flex items-center text-sm text-blue-400">
+                                    <span>${Object.keys(industry.processes).length} processes</span>
+                                    <i class="fas fa-arrow-right ml-2"></i>
+                                </div>
+                            </div>
+                        </div>
+                    `;
+                    card.onclick = () => this.showProcesses(key);
+                    grid.appendChild(card);
+                });
+            },
+            
+            showProcesses(industryKey) {
+                this.currentIndustry = industryKey;
+                const industry = wikiData.industries[industryKey];
+                
+                document.getElementById('industriesView').classList.add('hidden');
+                document.getElementById('processesView').classList.remove('hidden');
+                document.getElementById('processesTitle').textContent = `${industry.name} - Select Process`;
+                
+                const grid = document.getElementById('processesGrid');
+                grid.innerHTML = '';
+                
+                Object.entries(industry.processes).forEach(([key, process]) => {
+                    const defectCount = process.defects.length;
+                    const card = document.createElement('div');
+                    card.className = 'glass-card nav-card p-5';
+                    card.innerHTML = `
+                        <h4 class="font-semibold mb-2">${process.name}</h4>
+                        <p class="text-sm text-gray-400 mb-3">${process.parameters.slice(0, 3).join(', ')}...</p>
+                        <div class="flex items-center justify-between">
+                            <span class="text-xs bg-blue-500/20 text-blue-400 px-2 py-1 rounded">${defectCount} defects</span>
+                            <i class="fas fa-chevron-right text-gray-500"></i>
+                        </div>
+                    `;
+                    card.onclick = () => this.showDefects(key);
+                    grid.appendChild(card);
+                });
+                
+                this.updateBreadcrumb();
+            },
+            
+            showDefects(processKey) {
+                this.currentProcess = processKey;
+                const industry = wikiData.industries[this.currentIndustry];
+                const process = industry.processes[processKey];
+                
+                document.getElementById('processesView').classList.add('hidden');
+                document.getElementById('defectsView').classList.remove('hidden');
+                document.getElementById('searchContainer').classList.remove('hidden');
+                document.getElementById('addEntryBtn').classList.remove('hidden');
+                
+                document.getElementById('defectsTitle').textContent = process.name;
+                
+                // Render parameters
+                const paramsContainer = document.getElementById('parametersContainer');
+                paramsContainer.innerHTML = process.parameters.map(param => 
+                    `<span class="bg-blue-500/20 text-blue-300 px-3 py-1 rounded-full text-sm">${param}</span>`
+                ).join('');
+                
+                this.renderDefectsList(process.defects);
+                this.updateBreadcrumb();
+            },
+            
+            renderDefectsList(defects) {
+                // Sort by frequency (high > medium > low)
+                const freqOrder = { high: 0, medium: 1, low: 2 };
+                const sorted = [...defects].sort((a, b) => freqOrder[a.frequency] - freqOrder[b.frequency]);
+                
+                // Add custom defects if any
+                const customKey = `${this.currentIndustry}-${this.currentProcess}`;
+                if (this.customDefects[customKey]) {
+                    sorted.push(...this.customDefects[customKey]);
+                }
+                
+                document.getElementById('defectCount').textContent = `(${sorted.length})`;
+                
+                const list = document.getElementById('defectsList');
+                list.innerHTML = '';
+                
+                sorted.forEach((defect, index) => {
+                    const card = document.createElement('div');
+                    card.className = 'glass-card defect-card p-5 border-l-4 border-l-transparent';
+                    card.dataset.name = defect.name.toLowerCase();
+                    card.dataset.frequency = defect.frequency;
+                    
+                    const causes = Array.isArray(defect.causes) ? defect.causes.join(', ') : defect.causes;
+                    
+                    // Build academic sources HTML
+                    let sourcesHtml = '';
+                    if (defect.sources && defect.sources.length > 0) {
+                        const sourceLinks = defect.sources.map(src => `
+                            <a href="${src.url}" target="_blank" class="inline-flex items-center gap-1 text-xs text-blue-400 hover:text-blue-300 bg-blue-900/20 px-2 py-1 rounded border border-blue-800/50 hover:border-blue-600 transition-all mr-2 mb-2">
+                                <i class="fas fa-external-link-alt text-[10px]"></i>
+                                <span>${src.journal} (${src.year})</span>
+                            </a>
+                        `).join('');
+                        sourcesHtml = `
+                            <div class="mt-4 pt-3 border-t border-slate-700/50">
+                                <p class="text-xs text-gray-500 mb-2 flex items-center gap-1">
+                                    <i class="fas fa-book-open text-gray-600"></i>
+                                    Academic Sources (${defect.sources.length}):
+                                </p>
+                                <div class="flex flex-wrap">${sourceLinks}</div>
+                            </div>
+                        `;
+                    }
+                    
+                    // Build image gallery HTML
+                    let imagesHtml = '';
+                    if (defect.images && defect.images.length > 0) {
+                        const imageThumbnails = defect.images.map((img, i) => `
+                            <div class="relative group cursor-pointer" onclick="app.openImageModal('${img.url}', '${img.source}', '${img.authors}', '${img.license}')">
+                                <img src="${img.url}" alt="${defect.name}" class="w-16 h-16 object-cover rounded border border-slate-600 hover:border-blue-400 transition-all" loading="lazy" onerror="this.parentElement.style.display='none'">
+                                <div class="absolute inset-0 bg-black/50 opacity-0 group-hover:opacity-100 flex items-center justify-center rounded transition-opacity">
+                                    <i class="fas fa-search-plus text-white text-xs"></i>
+                                </div>
+                            </div>
+                        `).join('');
+                        imagesHtml = `
+                            <div class="mt-3">
+                                <p class="text-xs text-gray-500 mb-2">Example Images (${defect.images.length}):</p>
+                                <div class="flex flex-wrap gap-2">${imageThumbnails}</div>
+                            </div>
+                        `;
+                    } else {
+                        imagesHtml = `
+                            <div class="mt-3">
+                                <div class="w-20 h-20 bg-slate-700 rounded-lg flex items-center justify-center">
+                                    <i class="fas fa-image text-2xl text-gray-500"></i>
+                                </div>
+                                <p class="text-xs text-gray-500 mt-1">No images available</p>
+                            </div>
+                        `;
+                    }
+                    
+                    card.innerHTML = `
+                        <div class="flex items-start gap-4">
+                            <div class="flex-shrink-0">
+                                <span class="frequency-badge ${defect.frequency} px-3 py-1 rounded-full text-xs font-semibold uppercase">
+                                    ${defect.frequency}
+                                </span>
+                            </div>
+                            <div class="flex-1">
+                                <h4 class="font-semibold text-lg mb-2">${index + 1}. ${defect.name}</h4>
+                                <p class="text-gray-400 mb-3">${defect.description}</p>
+                                <div class="grid grid-cols-1 md:grid-cols-2 gap-3 text-sm mb-3">
+                                    <div class="bg-slate-800/50 p-3 rounded">
+                                        <span class="text-gray-500">Magnitude:</span>
+                                        <span class="text-gray-300 ml-2">${defect.magnitude}</span>
+                                    </div>
+                                    <div class="bg-slate-800/50 p-3 rounded">
+                                        <span class="text-gray-500">Causes:</span>
+                                        <span class="text-gray-300 ml-2">${causes}</span>
+                                    </div>
+                                </div>
+                                ${imagesHtml}
+                                ${sourcesHtml}
+                            </div>
+                        </div>
+                    `;
+                    list.appendChild(card);
+                });
+            },
+            
+            filterDefects() {
+                const searchTerm = document.getElementById('searchInput').value.toLowerCase();
+                const freqFilter = document.getElementById('filterFrequency').value;
+                
+                const cards = document.querySelectorAll('.defect-card');
+                cards.forEach(card => {
+                    const name = card.dataset.name;
+                    const freq = card.dataset.frequency;
+                    
+                    const matchesSearch = name.includes(searchTerm);
+                    const matchesFreq = freqFilter === 'all' || freq === freqFilter;
+                    
+                    card.classList.toggle('hidden', !(matchesSearch && matchesFreq));
+                });
+            },
+            
+            goHome() {
+                this.currentIndustry = null;
+                this.currentProcess = null;
+                document.getElementById('industriesView').classList.remove('hidden');
+                document.getElementById('processesView').classList.add('hidden');
+                document.getElementById('defectsView').classList.add('hidden');
+                document.getElementById('searchContainer').classList.add('hidden');
+                document.getElementById('addEntryBtn').classList.add('hidden');
+                this.updateBreadcrumb();
+            },
+            
+            goBack() {
+                if (this.currentProcess) {
+                    this.currentProcess = null;
+                    document.getElementById('defectsView').classList.add('hidden');
+                    document.getElementById('searchContainer').classList.add('hidden');
+                    document.getElementById('addEntryBtn').classList.add('hidden');
+                    document.getElementById('processesView').classList.remove('hidden');
+                }
+                this.updateBreadcrumb();
+            },
+            
+            updateBreadcrumb() {
+                const bc = document.getElementById('breadcrumb');
+                let html = '<span class="breadcrumb"><a href="#" onclick="app.goHome()">Home</a></span>';
+                
+                if (this.currentIndustry) {
+                    const industry = wikiData.industries[this.currentIndustry];
+                    html += ` <span class="text-gray-600">/</span> <span class="breadcrumb"><a href="#" onclick="app.goBack()">${industry.name}</a></span>`;
+                }
+                
+                if (this.currentProcess) {
+                    const process = wikiData.industries[this.currentIndustry].processes[this.currentProcess];
+                    html += ` <span class="text-gray-600">/</span> <span class="text-gray-300">${process.name}</span>`;
+                }
+                
+                bc.innerHTML = html;
+            },
+            
+            openModal() {
+                document.getElementById('addModal').classList.remove('hidden');
+            },
+            
+            closeModal() {
+                document.getElementById('addModal').classList.add('hidden');
+                document.getElementById('addDefectForm').reset();
+            },
+            
+            submitDefect(e) {
+                e.preventDefault();
+                const formData = new FormData(e.target);
+                
+                const newDefect = {
+                    name: formData.get('name'),
+                    description: formData.get('description'),
+                    frequency: formData.get('frequency'),
+                    magnitude: formData.get('magnitude') || 'N/A',
+                    causes: formData.get('causes').split(',').map(c => c.trim()).filter(c => c),
+                    isCustom: true
+                };
+                
+                // Save to localStorage
+                const key = `${this.currentIndustry}-${this.currentProcess}`;
+                if (!this.customDefects[key]) this.customDefects[key] = [];
+                this.customDefects[key].push(newDefect);
+                localStorage.setItem('customDefects', JSON.stringify(this.customDefects));
+                
+                // Refresh view
+                this.closeModal();
+                this.showDefects(this.currentProcess);
+            },
+            
+            openImageModal(url, source, authors, license) {
+                const modal = document.createElement('div');
+                modal.className = 'modal';
+                modal.id = 'imageModal';
+                modal.innerHTML = `
+                    <div class="modal-content" style="max-width: 90vw;">
+                        <div class="flex justify-between items-start mb-4">
+                            <h3 class="text-xl font-bold">Defect Image</h3>
+                            <button onclick="document.getElementById('imageModal').remove()" class="text-gray-400 hover:text-white">
+                                <i class="fas fa-times text-xl"></i>
+                            </button>
+                        </div>
+                        <div class="mb-4">
+                            <img src="${url}" alt="Defect" class="w-full max-h-[70vh] object-contain rounded-lg bg-slate-800">
+                        </div>
+                        <div class="bg-slate-800/50 p-4 rounded-lg text-sm">
+                            <div class="mb-2"><span class="text-gray-400">Source:</span> <span class="text-gray-200">${source || 'Unknown'}</span></div>
+                            <div class="mb-2"><span class="text-gray-400">Authors:</span> <span class="text-gray-200">${authors || 'Unknown'}</span></div>
+                            <div><span class="text-gray-400">License:</span> <span class="text-gray-200">${license || 'Unknown'}</span></div>
+                        </div>
+                    </div>
+                `;
+                document.body.appendChild(modal);
+                
+                // Close on background click
+                modal.addEventListener('click', (e) => {
+                    if (e.target === modal) modal.remove();
+                });
+            }
+        };
+        
+        // Initialize
+        document.addEventListener('DOMContentLoaded', () => app.init());
+    </script>
+</body>
+</html>
